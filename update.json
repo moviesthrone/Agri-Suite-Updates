@@ -1,0 +1,8 @@
+{
+  "version": "1.3.4",
+  "notes": [
+    "**Private repo support:** update checks now use a public `update.json` manifest (hosted in a small public \"updates\" repo). The source repo can stay private. No GitHub link is shown in the popup.",
+    "**Optional auto-publish:** the build workflow can upload the APK and refresh `update.json` in the public updates repo when `UPDATES_TOKEN` and `UPDATES_REPO` are configured."
+  ],
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.4/AEO-Agri-Suite-v1.3.4.apk"
+}
