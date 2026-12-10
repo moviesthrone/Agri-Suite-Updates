@@ -9,5 +9,6 @@
     "**Bottom tabs:** the active tab is bigger, bolder and marked with an accent bar.",
     "**Update popup on open:** if a newer version exists, the update popup opens directly when the app starts. The same popup shows the app size and a live **1–100%** download progress bar."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.7/AEO-Agri-Suite-v1.3.7.apk"
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.7/AEO-Agri-Suite-v1.3.7.apk",
+  "size": 741554
 }
