@@ -1,9 +1,13 @@
 {
-  "version": "1.3.6",
+  "version": "1.3.7",
   "notes": [
-    "**Same-name farmers fixed:** two farmers with the same name but different PPB numbers no longer share land and survey details. Records are joined by PPB; name matching happens only when the name is unique.",
-    "**Crop Calendar:** Crop Management → 📅 Calendar. Choose crop, sowing/planting date and acres. The app shows every date with the field work and product-wise fertilizer quantities (Urea, DAP, MOP, 20-20-0-13, SSP, gypsum, zinc) scaled to your acres. Detailed calendars for 10 major crops.",
-    "**Reports:** new Home card. Filter by village, crop, extent range, data source and category; see totals and a farmer list; export Excel or print/save as PDF."
+    "**Terms stay accepted:** the terms & consent page now opens only once. Acceptance is saved both in the app and in Android storage, so it no longer appears on every launch.",
+    "**Home stat boxes in dark mode:** the Cluster Profile stat boxes now follow the theme (dark surface and readable text) instead of staying light.",
+    "**Home Menu redesigned:** each menu section now has a heading and caption like the Tour Diary menu. Data is split into **Google Drive auto-sync** and **On this phone (local backup)**.",
+    "**Diary is wider:** the Tour Diary page and calendar use more of the screen, with larger date cells.",
+    "**About cleaned up:** the Open Tour Diary and Open Crop Guide buttons are removed.",
+    "**Bottom tabs:** the active tab is bigger, bolder and marked with an accent bar.",
+    "**Update popup on open:** if a newer version exists, the update popup opens directly when the app starts. The same popup shows the app size and a live **1–100%** download progress bar."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.6/AEO-Agri-Suite-v1.3.6.apk"
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.7/AEO-Agri-Suite-v1.3.7.apk"
 }
