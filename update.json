@@ -1,14 +1,11 @@
 {
-  "version": "1.3.7",
+  "version": "1.3.8",
   "notes": [
-    "**Terms stay accepted:** the terms & consent page now opens only once. Acceptance is saved both in the app and in Android storage, so it no longer appears on every launch.",
-    "**Home stat boxes in dark mode:** the Cluster Profile stat boxes now follow the theme (dark surface and readable text) instead of staying light.",
-    "**Home Menu redesigned:** each menu section now has a heading and caption like the Tour Diary menu. Data is split into **Google Drive auto-sync** and **On this phone (local backup)**.",
-    "**Diary is wider:** the Tour Diary page and calendar use more of the screen, with larger date cells.",
-    "**About cleaned up:** the Open Tour Diary and Open Crop Guide buttons are removed.",
-    "**Bottom tabs:** the active tab is bigger, bolder and marked with an accent bar.",
-    "**Update popup on open:** if a newer version exists, the update popup opens directly when the app starts. The same popup shows the app size and a live **1–100%** download progress bar."
+    "**Terms page fixed for good:** acceptance is now saved in three places — Android storage, browser storage and a cookie — so the terms screen no longer opens on every launch. It only returns when the terms version changes.",
+    "**Tour Diary is now part of the main page:** the separate `diary.html` iframe is gone. The calendar, entries, menu, holidays, sharing and backup now run inside the Diary tab, so switching tabs feels like one app.",
+    "**Home menu starts closed:** the Theme section is no longer open by default.",
+    "**Back button:** Android back now closes the diary menu/sub-page first, then returns to the main Home tab, then exits."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.7/AEO-Agri-Suite-v1.3.7.apk",
-  "size": 741554
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.8/AEO-Agri-Suite-v1.3.8.apk",
+  "size": 780411
 }
