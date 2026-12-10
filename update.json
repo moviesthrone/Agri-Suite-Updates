@@ -1,8 +1,9 @@
 {
-  "version": "1.3.4",
+  "version": "1.3.6",
   "notes": [
-    "**Private repo support:** update checks now use a public `update.json` manifest (hosted in a small public \"updates\" repo). The source repo can stay private. No GitHub link is shown in the popup.",
-    "**Optional auto-publish:** the build workflow can upload the APK and refresh `update.json` in the public updates repo when `UPDATES_TOKEN` and `UPDATES_REPO` are configured."
+    "**Same-name farmers fixed:** two farmers with the same name but different PPB numbers no longer share land and survey details. Records are joined by PPB; name matching happens only when the name is unique.",
+    "**Crop Calendar:** Crop Management → 📅 Calendar. Choose crop, sowing/planting date and acres. The app shows every date with the field work and product-wise fertilizer quantities (Urea, DAP, MOP, 20-20-0-13, SSP, gypsum, zinc) scaled to your acres. Detailed calendars for 10 major crops.",
+    "**Reports:** new Home card. Filter by village, crop, extent range, data source and category; see totals and a farmer list; export Excel or print/save as PDF."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.4/AEO-Agri-Suite-v1.3.4.apk"
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.6/AEO-Agri-Suite-v1.3.6.apk"
 }
