@@ -1,11 +1,11 @@
 {
-  "version": "1.3.8",
+  "version": "1.3.9",
   "notes": [
-    "**Terms page fixed for good:** acceptance is now saved in three places — Android storage, browser storage and a cookie — so the terms screen no longer opens on every launch. It only returns when the terms version changes.",
-    "**Tour Diary is now part of the main page:** the separate `diary.html` iframe is gone. The calendar, entries, menu, holidays, sharing and backup now run inside the Diary tab, so switching tabs feels like one app.",
-    "**Home menu starts closed:** the Theme section is no longer open by default.",
-    "**Back button:** Android back now closes the diary menu/sub-page first, then returns to the main Home tab, then exits."
+    "**Terms no longer block startup:** the app opens straight to Home every time. The terms popup now appears about 3 seconds after Home is visible instead of covering the app at launch.",
+    "**Accept once, gone for good:** accepting the terms saves it to Android storage, browser storage and a cookie, so the popup does not come back on later launches.",
+    "**No startup flash:** the terms screen is hidden from the very first paint until the delayed popup actually opens.",
+    "**Widget shortcuts:** search, today and diary actions now run immediately instead of waiting for the terms screen."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.8/AEO-Agri-Suite-v1.3.8.apk",
-  "size": 780411
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.9/AEO-Agri-Suite-v1.3.9.apk",
+  "size": 780451
 }
