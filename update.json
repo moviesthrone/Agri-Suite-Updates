@@ -1,11 +1,9 @@
 {
-  "version": "1.3.12",
+  "version": "1.3.15",
   "notes": [
-    "**Terms in About:** the About page now shows the full terms list, the consent status and the accepted date, with a button to read them again.",
-    "**Consent only when importing files:** the first time you import Excel files, a popup asks you to read and accept the terms. The import continues automatically after you agree.",
-    "**Asked only once:** acceptance is saved on the phone (Android storage, browser storage and a cookie), so later imports do not ask again.",
-    "**No startup screen:** nothing appears at launch; Home opens directly as before."
+    "Build fix: the Android window background is now set on the window's decor view, so the release APK compiles and installs.",
+    "Includes the Tour Diary edge fix from 1.3.14: same width, 14px corners and soft shadow as the Home cards, plus no WebView cache of old styles after an update."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.12/AEO-Agri-Suite-v1.3.12.apk",
-  "size": 779271
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.15/AEO-Agri-Suite-v1.3.15.apk",
+  "size": 781003
 }
