@@ -1,11 +1,11 @@
 {
-  "version": "1.3.9",
+  "version": "1.3.12",
   "notes": [
-    "**Terms no longer block startup:** the app opens straight to Home every time. The terms popup now appears about 3 seconds after Home is visible instead of covering the app at launch.",
-    "**Accept once, gone for good:** accepting the terms saves it to Android storage, browser storage and a cookie, so the popup does not come back on later launches.",
-    "**No startup flash:** the terms screen is hidden from the very first paint until the delayed popup actually opens.",
-    "**Widget shortcuts:** search, today and diary actions now run immediately instead of waiting for the terms screen."
+    "**Terms in About:** the About page now shows the full terms list, the consent status and the accepted date, with a button to read them again.",
+    "**Consent only when importing files:** the first time you import Excel files, a popup asks you to read and accept the terms. The import continues automatically after you agree.",
+    "**Asked only once:** acceptance is saved on the phone (Android storage, browser storage and a cookie), so later imports do not ask again.",
+    "**No startup screen:** nothing appears at launch; Home opens directly as before."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.9/AEO-Agri-Suite-v1.3.9.apk",
-  "size": 780451
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.12/AEO-Agri-Suite-v1.3.12.apk",
+  "size": 779271
 }
