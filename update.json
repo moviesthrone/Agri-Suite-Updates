@@ -1,9 +1,8 @@
 {
-  "version": "1.3.18",
+  "version": "1.3.19",
   "notes": [
-    "**The update folder now opens by itself.** When the new APK finishes downloading, the app opens `Downloads > AEO Agri Suite > Updates` in My Files (or the phone's file manager) and shows an **Open folder** button. Tap the APK right there to install. The broken completed-download notification is still removed.",
-    "The folder opens only while the app is on screen; if the download finishes in the background, use the **Open folder** button in the update popup."
+    "**Compact update popup.** The rocket now sits beside the **New Update Available** heading, the fonts are smaller and the card is shorter, so it covers less of the screen. Download notes scroll inside a shorter box."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.18/AEO-Agri-Suite-v1.3.18.apk",
-  "size": 783207
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.19/AEO-Agri-Suite-v1.3.19.apk",
+  "size": 783199
 }
