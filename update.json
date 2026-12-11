@@ -1,9 +1,8 @@
 {
-  "version": "1.3.21",
+  "version": "1.3.23",
   "notes": [
-    "**Large backup restore fixed.** Backups bigger than 8 MB (for example a 22 MB `AEO-Agri-Data-....json`) now restore correctly. The app copies the picked file and reads it in small chunks instead of sending one huge string through the WebView bridge.",
-    "**Screen refreshes after restore.** The CB & RB page now shows the restored farmers immediately, without needing to reopen the app."
+    "**Share copies moved.** Tour Diary share files (PDF / Word / Excel) now save to `Downloads/AEO_Agri_Suite/Tour Diary/Share` instead of the top-level `Share` folder."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.21/AEO-Agri-Suite-v1.3.21.apk",
-  "size": 785999
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.23/AEO-Agri-Suite-v1.3.23.apk",
+  "size": 786187
 }
