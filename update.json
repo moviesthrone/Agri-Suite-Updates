@@ -1,14 +1,10 @@
 {
-  "version": "1.3.24",
+  "version": "1.3.25",
   "notes": [
-    "**One Backup & Restore screen.** The main menu now has a single **💾 Backup & Restore** item. It shows App Data, Tour Diary and Google Drive in one place, so there is no more confusion between two backup menus.",
-    "**One Restore button.** Pick any backup file and the app detects whether it is App Data (`kind: aeo-agri-suite-backup`) or Tour Diary (`app: AEOsTourDiary`) and restores it. Tour Diary still asks Merge or Replace.",
-    "**Tour Diary menu cleaned up.** The separate Backup / Restore / Drive section is gone from the Tour Diary menu. Automatic diary backup still runs silently after every entry.",
-    "**Two separate Google Drive files.** App Data uses `AEO-Agri-Suite-Data.json` and Tour Diary keeps `AEOs-Tour-Diary-Sync.json`. Each card shows its linked file, **Last synced date/time**, `Auto-sync ON`, and **Sync now / Create file / Link file / Stop**.",
-    "**App Data auto-sync.** App data now syncs to Drive after an Excel import, a backup, a restore or a delete, with a 1.5 second debounce.",
-    "**Manual diary backup is dated.** Tapping **Backup now** saves a new `AEOs-Tour-Diary-YYYY-MM-DD_HHMM.json`; the automatic backup keeps overwriting `AEOs-Tour-Diary-Backup.json`.",
-    "**Old links still work.** A Drive file linked by an older build is kept; it is matched to App Data or Tour Diary by its file name."
+    "**English names in every list.** Search results, farmer profile, reports, Excel/PDF and Make Lists now prefer the English name from any imported sheet. The Telugu name is kept as the second line. When no English name exists, the Telugu name is shown.",
+    "**Make Lists for schemes.** The home card and Make Lists page now say that you can make beneficiary lists for schemes, not only fill a proforma.",
+    "**Powerful Search panel.** The whole CB & RB search card is highlighted in blue with a **⚡ Powerful Search** caption listing PPB, name, mobile, Aadhaar, survey, crop and bank."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.24/AEO-Agri-Suite-v1.3.24.apk",
-  "size": 788599
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.25/AEO-Agri-Suite-v1.3.25.apk",
+  "size": 789247
 }
