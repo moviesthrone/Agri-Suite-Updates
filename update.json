@@ -1,10 +1,8 @@
 {
-  "version": "1.3.26",
+  "version": "1.3.27",
   "notes": [
-    "**Village Dashboard.** Home → Cluster Profile → **Village-wise details** now has a 👥 button on every village. It opens a village dashboard with farmer count, lands, total area, RB/Bima summary, crop chips and the full farmer list.",
-    "**Crop-wise farmer lists.** Tap any crop chip (Paddy, Cotton, …) to see only the farmers who grew that crop. Excel saves to `Downloads/AEO_Agri_Suite/Reports`; PDF opens the print sheet.",
-    "**Cleaner search result.** CB & RB results now show the name with small **RB / CB / Bima** chips on the same row, then village · mandal, then **PPB · full Aadhaar · mobile · Call** in one line. The Telugu name is no longer repeated when an English name is shown."
+    "**Shorter farmer profile header.** The green box is now compact: the **RB / CB / Bima** chips sit small at the right of the name, and **PPB · Aadhaar · Call** share one row under the father/village line. The separate Call row and badge row are gone, so the header takes noticeably less height."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.26/AEO-Agri-Suite-v1.3.26.apk",
-  "size": 793139
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.27/AEO-Agri-Suite-v1.3.27.apk",
+  "size": 793363
 }
