@@ -1,10 +1,13 @@
 {
-  "version": "1.3.28",
+  "version": "1.3.29",
   "notes": [
-    "**Village-wise profile is easier to spot.** The **Village-wise details** section in Home → Cluster Profile, and the village dashboard header, now have a soft green highlight.",
-    "**Crop-wise reports carry more columns.** When a crop is selected in Reports, the table, Excel and PDF now include **father name**, **total extent** and **crop extent** as separate columns, plus the **crop's survey numbers**. The village dashboard Excel/PDF has the same columns.",
-    "**Farmer Registry mobile import.** The Import screen has a new **📱 FR Mobile Numbers** option. Upload an Excel with **Farmer ID** and **Farmer Registry mobile number**; the app matches it to existing farmers and keeps that number separately. Search results, the village dashboard and Make Lists use the registry mobile first, the profile green box shows it first, and the Overview tab shows both the registry number and the older mobile."
+    "**Farmer ID is back in Overview.** The farmer details card is now a compact two-column proforma with **Farmer ID** near PPB. When the ID is missing it shows a red **Not Registered** instead of a blank dash.",
+    "**Key points rebuilt.** The first row is **Rythu Bharosa · Rythu Bima · Farmer ID**, and the second row is **CB area · Cropped area · No Crop area**. Missing Farmer ID turns the box red, and the boxes are shorter.",
+    "**Refresh Cluster Profile.** A 🔄 button beside the Cluster Profile heading clears the cache and recalculates all counts from the latest imported Excel data.",
+    "**Crop colours in Land & crops.** Every survey crop gets its own colour: Paddy green, Cotton amber, Maize blue, and a stable colour for every other crop.",
+    "**Survey checkboxes.** Tick one or more survey numbers beside any land to see the **Selected surveys** count and the **Selected total** of those full survey extents.",
+    "**Shorter land card.** The survey card no longer repeats **Year** or says **Irrigation source**; it shows just **Irrigated** or **Rainfed**, and **Last updated** became a shorter **Updated on** date."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.28/AEO-Agri-Suite-v1.3.28.apk",
-  "size": 795059
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.29/AEO-Agri-Suite-v1.3.29.apk",
+  "size": 797603
 }
