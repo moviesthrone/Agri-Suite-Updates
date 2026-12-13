@@ -1,13 +1,9 @@
 {
-  "version": "1.3.29",
+  "version": "1.3.31",
   "notes": [
-    "**Farmer ID is back in Overview.** The farmer details card is now a compact two-column proforma with **Farmer ID** near PPB. When the ID is missing it shows a red **Not Registered** instead of a blank dash.",
-    "**Key points rebuilt.** The first row is **Rythu Bharosa · Rythu Bima · Farmer ID**, and the second row is **CB area · Cropped area · No Crop area**. Missing Farmer ID turns the box red, and the boxes are shorter.",
-    "**Refresh Cluster Profile.** A 🔄 button beside the Cluster Profile heading clears the cache and recalculates all counts from the latest imported Excel data.",
-    "**Crop colours in Land & crops.** Every survey crop gets its own colour: Paddy green, Cotton amber, Maize blue, and a stable colour for every other crop.",
-    "**Survey checkboxes.** Tick one or more survey numbers beside any land to see the **Selected surveys** count and the **Selected total** of those full survey extents.",
-    "**Shorter land card.** The survey card no longer repeats **Year** or says **Irrigation source**; it shows just **Irrigated** or **Rainfed**, and **Last updated** became a shorter **Updated on** date."
+    "**Refresh sits on the far right.** The Cluster Profile 🔄 button now comes after the village selector, at the right edge of the header.",
+    "**Survey checkbox on the top-right.** Every survey-number row keeps its tick box at the right end of the row, leaving the survey number, base survey and extent together on the left."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.29/AEO-Agri-Suite-v1.3.29.apk",
-  "size": 797603
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.31/AEO-Agri-Suite-v1.3.31.apk",
+  "size": 797451
 }
