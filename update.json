@@ -1,9 +1,8 @@
 {
-  "version": "1.3.31",
+  "version": "1.3.34",
   "notes": [
-    "**Refresh sits on the far right.** The Cluster Profile 🔄 button now comes after the village selector, at the right edge of the header.",
-    "**Survey checkbox on the top-right.** Every survey-number row keeps its tick box at the right end of the row, leaving the survey number, base survey and extent together on the left."
+    "**Refresh opposite the heading.** The Cluster Profile 🔄 button now sits alone at the top-right, directly facing the title. The village filter moved to its own row below the heading so the button is never pushed aside."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.31/AEO-Agri-Suite-v1.3.31.apk",
-  "size": 797451
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.34/AEO-Agri-Suite-v1.3.34.apk",
+  "size": 797879
 }
