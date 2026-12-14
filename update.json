@@ -1,10 +1,14 @@
 {
-  "version": "1.3.39",
+  "version": "1.3.40",
   "notes": [
-    "**Telugu pest and disease names completed.** The audit's Telugu-name items now show the local names in full: **ఉల్లికోడు** (gall midge), **పచ్చ దీపపు పురుగు** (green leafhopper), **తామర పురుగు / కత్తెర పురుగు** (thrips & armyworm), **పాము పొడుగు** (sheath blight) and **గోధుమ రంగు ఆకుమచ్చలు** (brown spot) in paddy.",
-    "**Other crops.** Maize now shows పేనుబంక / దీపపు పురుగు; cotton shows పచ్చదోమ, పేనుబంక, తామర, తెల్లదోమ and బాక్టీరియల్ ఆకుమచ్చ తెగులు; greengram shows పేనుబంక.",
-    "**No other changes.** Sequence numbers and title-font items remain excluded as requested."
+    "**New Agri Magazines module.** A **వ్యవసాయ పత్రికలు / Agri Magazines** card now sits on the Home page beside **Reports**, so nothing else moved and the home screen did not grow a row. Tapping it opens a dashboard with summary tiles, source status, filter chips and an **Updates** feed.",
+    "**Two official sources, one feed.** **వ్యవసాయ పాడిపంటలు** is read from `agri.telangana.gov.in/content_padi.php` — all 60 linked issues from November 2020 to November 2026. **Agromet advisories** are read from `pjtau.edu.in/agromet-advisories/` — every dated bulletin (325 at the time of release), including the latest `XXXVII/99/2026` of 12.12.2026. Items are merged, de-duplicated and sorted newest first, grouped by month.",
+    "**Sync button and auto sync.** The 🔄 Sync button refreshes both lists. The module also syncs by itself when the saved list is more than six hours old. A red count on the Home card shows how many issues arrived since you last opened it. Offline, the last saved list stays visible.",
+    "**Download and read.** Each item has a **Download** button that saves the PDF through the phone's Download Manager into `Downloads/AEO_Agri_Suite/Magazines/Padipantalu/<file>.pdf` or `.../Agromet/<file>.pdf`, with a live percentage. Once downloaded, the button becomes **Open** and hands the file to the phone's PDF viewer — the app never renders PDFs itself.",
+    "**Brief notes.** Tapping **📝 Summary** opens a short AI-style note with the key points of that issue: latest Padipantalu (November 2026) and agromet bulletins 96–99 of 2026. The notes were written after reading those documents; issues without a reviewed note simply do not show the button — the app does not invent a summary it has not read.",
+    "**Honest limits.** Padipantalu PDFs are scanned/outlined pages and PJTAU keeps most bulletins on Google Drive, so nothing is summarised on the phone. A very large Drive file can hit Google's download quota; the app then says so instead of saving a broken PDF.",
+    "**No other changes.** Crop guide, Reports, Make Lists, Tour Diary and Backup & Restore are untouched."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.39/AEO-Agri-Suite-v1.3.39.apk",
-  "size": 852863
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.40/AEO-Agri-Suite-v1.3.40.apk",
+  "size": 866475
 }
