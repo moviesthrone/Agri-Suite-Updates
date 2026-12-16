@@ -1,8 +1,14 @@
 {
-  "version": "1.3.48-preview",
+  "version": "1.3.49",
   "notes": [
-    "Bug fixes and improvements."
+    "**Signed offline activation (ECDSA P-256).** A code is now a signed 81-byte packet (`magic 0xA2 | 10-byte device token | 4-byte expiry day | 2-byte licence ref | 64-byte ECDSA signature`), encoded as 130 Base32 characters in 26 hyphenated groups. The app verifies the signature, the device token and the expiry offline using the embedded public key, so decompiling the APK no longer reveals a secret that can generate codes for other phones.",
+    "**Old HMAC secret removed.** The former XOR-masked symmetric key and HMAC code generator are gone from `MainActivity.java`. Codes from 1.3.48 and earlier are no longer accepted for new activations.",
+    "**Existing activated phones keep working.** A phone already activated on 1.3.48 or earlier (including the 1.3.49-preview test build) is migrated once to a legacy flag on first launch, so updating to 1.3.49 does not lock it out. Fresh installs and other phones need a new signed code.",
+    "**Expiry and licence reference.** Codes can be lifetime (no expiry) or valid through a UTC date chosen when generating; an expired code shows its own message on the activation screen. The optional 0–65535 licence/reference number is stored with the activation.",
+    "**Activation screen.** The code field accepts the longer 130-character code (up to 400 characters with hyphens/spaces/lowercase) and reports invalid and expired codes separately.",
+    "**Owner tools shipped beside the app.** `tools/aeo-license.py` (Python 3.8+, standard library only) generates codes from the private key; `AEO-Activation-Setup.md` explains the one-time `init`, daily `code` command, expiry choices and key-safety rules. Keep `aeo-license-private.json` in the same folder as the script and never upload it anywhere.",
+    "**Nothing else changed.** All 93 crop guides (26 agri, 53 horti, 14 special), Reports, Magazines, Tour Diary, Make Lists, Backup & Restore and the calendar are untouched. The Special Practices PDF remains `AEO-Special-Practices-1.3.48.pdf`."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.48-preview/AEO-Agri-Suite-v1.3.48-preview.apk",
-  "size": 910371
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.49/AEO-Agri-Suite-v1.3.49.apk",
+  "size": 913287
 }
