@@ -1,14 +1,12 @@
 {
-  "version": "1.3.49",
+  "version": "1.3.50",
   "notes": [
-    "**Signed offline activation (ECDSA P-256).** A code is now a signed 81-byte packet (`magic 0xA2 | 10-byte device token | 4-byte expiry day | 2-byte licence ref | 64-byte ECDSA signature`), encoded as 130 Base32 characters in 26 hyphenated groups. The app verifies the signature, the device token and the expiry offline using the embedded public key, so decompiling the APK no longer reveals a secret that can generate codes for other phones.",
-    "**Old HMAC secret removed.** The former XOR-masked symmetric key and HMAC code generator are gone from `MainActivity.java`. Codes from 1.3.48 and earlier are no longer accepted for new activations.",
-    "**Existing activated phones keep working.** A phone already activated on 1.3.48 or earlier (including the 1.3.49-preview test build) is migrated once to a legacy flag on first launch, so updating to 1.3.49 does not lock it out. Fresh installs and other phones need a new signed code.",
-    "**Expiry and licence reference.** Codes can be lifetime (no expiry) or valid through a UTC date chosen when generating; an expired code shows its own message on the activation screen. The optional 0–65535 licence/reference number is stored with the activation.",
-    "**Activation screen.** The code field accepts the longer 130-character code (up to 400 characters with hyphens/spaces/lowercase) and reports invalid and expired codes separately.",
-    "**Owner tools shipped beside the app.** `tools/aeo-license.py` (Python 3.8+, standard library only) generates codes from the private key; `AEO-Activation-Setup.md` explains the one-time `init`, daily `code` command, expiry choices and key-safety rules. Keep `aeo-license-private.json` in the same folder as the script and never upload it anywhere.",
-    "**Nothing else changed.** All 93 crop guides (26 agri, 53 horti, 14 special), Reports, Magazines, Tour Diary, Make Lists, Backup & Restore and the calendar are untouched. The Special Practices PDF remains `AEO-Special-Practices-1.3.48.pdf`."
+    "**Crop Management Sync button.** The **🔄 సింక్ / Sync** button is at the top-right of the **పంట నిర్వహణ / Crop Management** heading, matching the Magazines screen. A small status line underneath shows the last successful sync date.",
+    "**Crop guides update without an APK update.** Sync downloads `content.json` from the public updates repo (`https://raw.githubusercontent.com/moviesthrone/Agri-Suite-Updates/main/content.json`, or the repo set in `vars.UPDATES_REPO`) through a new native bridge `fetchContent()` that only allows HTTPS `raw.githubusercontent.com`. All 93 built-in guides (26 agriculture, 53 horticulture, 14 special practices) can have their name, subtitle, chips, glance table, practice stages, pests and diseases replaced.",
+    "**Offline fallback and validation.** The built-in guides inside the APK stay as the fallback. A synced snapshot is validated and saved on the phone, so it survives closing the app and works offline; if Sync fails or returns invalid JSON, the previous guides stay visible and a failure message is shown. Sync can refresh guides that already exist in the app; adding a brand-new crop tab still needs an APK update.",
+    "**Content channel.** `tools/build-content.js` converts `agri-crops.js` into `content.json` (`schema: 1`, all 93 crops). The updated workflow runs it on every build and publishes `content.json` to the updates repo; dashed test builds refresh `content.json` only and never touch `update.json`.",
+    "**Everything else is unchanged.** Activation, Reports, Magazines, Tour Diary, Make Lists, Backup & Restore, the calendar and the Special Practices PDF remain as in 1.3.49."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.49/AEO-Agri-Suite-v1.3.49.apk",
-  "size": 913287
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.50/AEO-Agri-Suite-v1.3.50.apk",
+  "size": 916667
 }
