@@ -1,10 +1,18 @@
 {
-  "version": "1.3.45-preview",
+  "version": "1.3.47-preview",
   "notes": [
-    "**Sync button is now top-right of the heading.** The **🔄 సింక్** button sits opposite the **వ్యవసాయ పత్రికలు** title at the top-right, instead of dropping below the title or centring beside the subtitle on narrow phones.",
-    "**Shorter summary boxes.** The **Total**, **New**, **Downloaded** and **Last sync** tiles are now compact: less padding, smaller numbers and tighter spacing, so the Updates list starts higher on the screen. The date in the Last-sync tile uses a slightly smaller size so it still fits in one line.",
-    "**Nothing else moved.** Sync behaviour, sources, filters, downloads and the Reports module are unchanged."
+    "**Nine more special-practice guides.** The **ప్రత్యేక పద్ధతులు / Special practices** tab now holds fourteen guides instead of five; all are written in Telugu and English for field use, with a glance table and 3–4 practice stages.",
+    "**వరి SRI పద్ధతి / SRI paddy.** 12–15 day seedlings, one seedling at 25×25 cm, AWD watering, cono weeder and the fertiliser/seed-rate changes that make SRI work.",
+    "**సిరిధాన్యాలు / Millets.** Ragi, bajra, foxtail and little millet seed rates, spacing and duration, rainfed nutrient plan, 2–3 protective irrigations, harvest and MSP/value-addition notes.",
+    "**మల్చింగ్ మరియు ఫారం పాండ్ / Mulching and farm pond.** Straw and plastic mulch thickness, evaporation and weed savings, 20×20×3 m pond construction with HDPE lining, and the acre-inches of water it really stores.",
+    "**యంత్రాల కేంద్రం (CHC) / Custom Hiring Centre.** Which machine for which operation, booking and rate basics, a pre-hire checklist and advice for small holdings.",
+    "**మట్టి పరీక్ష / Soil testing.** Zigzag sampling, 0–15 cm depth, 500 g sample, how to read pH/EC/OC/N/P/K/Zn/B, and the zinc, boron, gypsum and lime corrections.",
+    "**విత్తన శుద్ధి చార్ట్ / Seed treatment chart.** Crop-wise doses for paddy, maize, pulses, cotton and groundnut, the correct order for bio-agents, and storage precautions.",
+    "**పంట బీమా (PMFBY) / Crop insurance.** Enrolment window, farmer premium (2% / 1.5% / 5%), what is covered, the 72-hour loss report and the claim process.",
+    "**నిల్వ మరియు తేమ / Storage and moisture.** Safe moisture for paddy, maize, pulses, groundnut and chilli, godown stacking, hermetic bags, licensed fumigation and aflatoxin warning signs.",
+    "**బోదెలపై పశుగ్రాసం / Fodder on bunds.** Subabul, gliricidia and hybrid napier spacing, lopping schedule, nitrogen fixation and the shade/root precautions.",
+    "**Existing guides untouched.** The first five special guides (El Niño, zero-till maize, drum-seeder paddy, greengram and blackgram in paddy fallow) and the 79 crop guides remain as they were; Reports, Magazines, Tour Diary and Backup & Restore are unchanged."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.45-preview/AEO-Agri-Suite-v1.3.45-preview.apk",
-  "size": 886231
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.47-preview/AEO-Agri-Suite-v1.3.47-preview.apk",
+  "size": 909867
 }
