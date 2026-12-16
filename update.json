@@ -1,14 +1,10 @@
 {
-  "version": "1.3.44-preview",
+  "version": "1.3.45-preview",
   "notes": [
-    "**Cross-tab reports.** A new **Cross-tab** chip turns the same screen into a matrix. Choose the **record type** — **Farmers** or **Survey / land rows** — then pick the **rows** and **columns** fields (village, mandal, caste, crop, source, land class, RB status, Bima status, season or year). Every cell, row and column carries a total.",
-    "**Four measures.** The matrix can count **extent (acres)**, **farmers**, **survey rows** or **pending RB amount**. The choice, record type and row/column fields are remembered between visits.",
-    "**13 more presets in one dropdown.** A **More reports** dropdown adds **RB credited**, **DBT phase summary**, **Treasury summary**, **RB without bank**, **Bima enrolled**, **Bima ineligibility reasons**, **Mandal summary**, **Caste summary**, **Land use**, **FR-only farmers**, **RB without CB**, **RB without Bima** and **Farmers without survey**.",
-    "**Built for work lists.** RB credited lists only cleared DBT records with amount and balance; the phase and treasury summaries group totals by phase/treasury (including records with no phase/treasury); RB without bank flags missing bank or IFSC; Bima enrolled and reasons give the LIC list and the grouped rejection reasons; mandal, caste and land-use summaries roll up farmers, extent, RB and Bima counts; the three data-quality presets list RB records missing CB, Bima or survey details.",
-    "**Filters and exports are unchanged.** Village, crop, acres, source, category, RB and Bima filters apply to the new presets and the cross-tab. Excel still writes **Summary + Data**, and PDF/print keeps the A4-landscape layout under `Downloads/AEO_Agri_Suite/Reports/`.",
-    "**Earlier reports untouched.** The eight Phase 1 reports and the custom builder behave exactly as before.",
-    "**Not included in Phase 3:** Aadhaar/mobile masking, PDF letterhead/signature polish and a recent-export history. Those remain candidates for a later phase."
+    "**Sync button is now top-right of the heading.** The **🔄 సింక్** button sits opposite the **వ్యవసాయ పత్రికలు** title at the top-right, instead of dropping below the title or centring beside the subtitle on narrow phones.",
+    "**Shorter summary boxes.** The **Total**, **New**, **Downloaded** and **Last sync** tiles are now compact: less padding, smaller numbers and tighter spacing, so the Updates list starts higher on the screen. The date in the Last-sync tile uses a slightly smaller size so it still fits in one line.",
+    "**Nothing else moved.** Sync behaviour, sources, filters, downloads and the Reports module are unchanged."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.44-preview/AEO-Agri-Suite-v1.3.44-preview.apk",
-  "size": 886187
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.45-preview/AEO-Agri-Suite-v1.3.45-preview.apk",
+  "size": 886231
 }
