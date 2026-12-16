@@ -1,14 +1,14 @@
 {
-  "version": "1.3.41-preview",
+  "version": "1.3.44-preview",
   "notes": [
-    "**Bottom bar fills the real gaps.** **About** moved out of the bottom bar (it is still in the ☰ menu) and **📊 Reports** took its place. The six tabs are now Home, CB & RB, Crops, Tour Diary, Make Lists and Reports — you no longer have to go back to Home to open Reports.",
-    "**The ☰ drawer is a real menu.** A **Go to** section at the top gives one-tap shortcuts to Home, Crops, CB & RB, Reports, Make Lists, Tour Diary and Magazines; choosing one closes the drawer and opens that screen. Theme, Widgets, Data and App stay below as before.",
-    "**One credit place, not nine.** The repeated \"App Developed By…\" line at the bottom of every screen is removed; the full credit stays on **About** (and the small TeamMT badge stays in the header). A compact footer in the drawer shows the app version and TeamMT.",
-    "**Magazines dashboard starts sooner.** The six source rows are folded into one **Sources** row with a count — tap it to see each source's item count or sync error. Summary tiles and filter chips stay on top, so the Updates list is closer to the first screen.",
-    "**NEW badge moves beside the title.** The red new-issue count on the Magazines card now sits inline after the card title instead of floating over the description text on two-column phones.",
-    "**Housekeeping.** Removed two stray closing tags from `index.html`, and fixed a missing colour variable on the magazine action buttons (`--text` → `--ink`) so they follow the normal theme colour reliably.",
-    "**Not included in this preview:** the Home dashboard compaction, label glossary cleanup, language-button redesign, and text-size/contrast changes. Those are still suggestions and can be added after you test this."
+    "**Cross-tab reports.** A new **Cross-tab** chip turns the same screen into a matrix. Choose the **record type** — **Farmers** or **Survey / land rows** — then pick the **rows** and **columns** fields (village, mandal, caste, crop, source, land class, RB status, Bima status, season or year). Every cell, row and column carries a total.",
+    "**Four measures.** The matrix can count **extent (acres)**, **farmers**, **survey rows** or **pending RB amount**. The choice, record type and row/column fields are remembered between visits.",
+    "**13 more presets in one dropdown.** A **More reports** dropdown adds **RB credited**, **DBT phase summary**, **Treasury summary**, **RB without bank**, **Bima enrolled**, **Bima ineligibility reasons**, **Mandal summary**, **Caste summary**, **Land use**, **FR-only farmers**, **RB without CB**, **RB without Bima** and **Farmers without survey**.",
+    "**Built for work lists.** RB credited lists only cleared DBT records with amount and balance; the phase and treasury summaries group totals by phase/treasury (including records with no phase/treasury); RB without bank flags missing bank or IFSC; Bima enrolled and reasons give the LIC list and the grouped rejection reasons; mandal, caste and land-use summaries roll up farmers, extent, RB and Bima counts; the three data-quality presets list RB records missing CB, Bima or survey details.",
+    "**Filters and exports are unchanged.** Village, crop, acres, source, category, RB and Bima filters apply to the new presets and the cross-tab. Excel still writes **Summary + Data**, and PDF/print keeps the A4-landscape layout under `Downloads/AEO_Agri_Suite/Reports/`.",
+    "**Earlier reports untouched.** The eight Phase 1 reports and the custom builder behave exactly as before.",
+    "**Not included in Phase 3:** Aadhaar/mobile masking, PDF letterhead/signature polish and a recent-export history. Those remain candidates for a later phase."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.41-preview/AEO-Agri-Suite-v1.3.41-preview.apk",
-  "size": 869251
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.44-preview/AEO-Agri-Suite-v1.3.44-preview.apk",
+  "size": 886187
 }
