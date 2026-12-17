@@ -1,11 +1,12 @@
 {
-  "version": "1.3.58",
+  "version": "1.3.59",
   "notes": [
-    "**Full Survey Number search.** Buckets Excel sheets have separate **Survey Number** (`1009`) and **Sub Survey Number** (`K/K/1/1/1` or `1009/K/K/1/1/1` or `A`) columns. The app was reading only the main number, so sub-divisions never matched CB and many farmers became ambiguous. It now builds the complete survey (`1009/K/K/1/1/1`, `1001-b/A`, `1074/D/1`) and searches CB with that exact full number.",
-    "**Portal headers auto-detected.** `Bucket ID` maps to Unique ID, `Identifier Name` maps to Father Name, and `Survey Number` + `Sub Survey Number` map to the full survey for both Unclaimed and Claimed Buckets.",
-    "**Exact header priority.** Exact column matches now always win over partial matches, so Claimed Buckets picks `Bucket ID` as Unique ID and the last column as Farmer ID correctly.",
-    "**Unchanged from 1.3.57.** Exact survey first, then base survey, then compact fallback, then Farmer Name + Father Name. FR Mobile bridge/missing flag, mobile check, RB/Bima abstract and Excel export work as before."
+    "**Telugu Farmer Name + Father combined key.** CB/farmer records are indexed with the combined key `name-father` (normalized Telugu name + father/identifier name, e.g. `మామిడిపల్లి రమేష్` + `రాజయ్య`). When survey mapping fails or stays ambiguous, Unclaimed Buckets maps PPB using this combined key.",
+    "**Survey narrows duplicate name+father matches.** If more than one CB farmer shares the same Telugu name+father, survey numbers decide which single farmer matches. If still more than one farmer matches, the row is kept and marked Ambiguous.",
+    "**CB now keeps FatherName.** CB import mapping includes `father` and `fatherTel`, so CB `FarmerName` + `FatherName` can form the same combined key. Existing RB/Bima/FR father data is also used.",
+    "**New match label.** Rows resolved with name+father (and survey tie-break) show the match method in the list and Excel export.",
+    "**Unchanged from 1.3.58.** Exact full survey number match (Survey Number + Sub Survey Number), FR Mobile bridge/missing flag, mobile check, RB/Bima abstract and Excel export work as before."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.58/AEO-Agri-Suite-v1.3.58.apk",
-  "size": 936507
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.59/AEO-Agri-Suite-v1.3.59.apk",
+  "size": 936991
 }
