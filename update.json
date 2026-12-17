@@ -1,12 +1,15 @@
 {
-  "version": "1.3.55",
+  "version": "1.3.56",
   "notes": [
-    "**Farmer Registry is a separate module.** Removed from the Home Work/Knowledge tab bar. It now has its own wide module tile in the Work panel and its own bottom navigation item (**🪪 Registry**), plus a shortcut in Menu → Go to.",
-    "**Central Import menu.** Mini CB & RB no longer has Import buttons in the header or empty state; the empty state points to **☰ Menu → 📥 Import**. Menu now has an **Import** section with one tap opening the full import chooser: RB, CB, Bima, Farmer Registry (FR), FR Mobile and Restore from Backup.",
-    "**Import navigation.** After importing RB/CB/Bima the app lands in Mini CB & RB; after importing FR / FR Mobile it lands in the Farmer Registry module.",
-    "**Farmer Registry screen.** The module points to Menu → Import for Farmer Registry / FR Mobile upload; imported Farmer ID wise pending unclaimed bucket details will be added after the format is finalised.",
-    "**Unchanged core.** Make Lists Upload/Create Proforma and Saved Proformas, season-wise CB dashboards, Lands & Crops single-card surveys, season colours, father name in search results, Knowledge chips, Crop Management, Magazines, Reports, Tour Diary, Backup & Restore, activation and all 93 built-in crop guides work as before."
+    "**Two new import types in ☰ Menu → 📥 Import.** **📦 Unclaimed Buckets** and **✅ Claimed Buckets** are added to the import chooser and to the Farmer Registry quick upload buttons. Both support one or many files at a time.",
+    "**Unclaimed Buckets.** Rows are grouped by **Unique ID** into one farmer, all survey numbers are kept, and repeated survey rows are removed. PPB mapping checks an **exact Survey Number match first**, then falls back to **Farmer Name + Father Name**. Farmers with no match are kept and flagged as PPB not mapped; multiple survey matches without a name/father tie-break are flagged ambiguous.",
+    "**Claimed Buckets (final list).** Rows are grouped by **Unique ID** and the **last column is treated as Farmer ID** when no Farmer ID header is detected. The Farmer ID is bridged through the imported **FR Mobile** file to get the mobile number and PPB; RB/Bima abstracts are then mapped using that PPB. A claimed row whose Farmer ID is not in FR Mobile is kept and flagged **Not found in FR Mobile**.",
+    "**Mobile check.** For claimed farmers, the FR Mobile number is compared with the RB/Bima phone and shown as **Mobile ✓**, **Mobile mismatch**, **No phone data** or **No FR Mobile number**.",
+    "**Complete farmer abstract.** Both lists show Unique ID, Farmer ID, names, surveys, PPB, village/mandal/district, Rythu Bharosa land extent, non-arable / arable / fallow / payable extent, Rythu Bandhu credited status, amount / balance / DBT amount, land-wise survey details, Bima Aadhaar, Bima phone, address and **nominee mobile only** (no nominee name).",
+    "**On-screen lists and Excel export.** The Farmer Registry view has **Claimed (Final)** and **Unclaimed** tabs with summary counts, search, status filters and expandable farmer cards. **Excel** exports a workbook with **Summary**, **Claimed Final** and **Unclaimed** sheets to `AEO_Agri_Suite/Farmer Registry`.",
+    "**Bucket imports never create ghost farmers.** Unclaimed / Claimed rows are stored as raw imports for the report only; existing RB, CB, Bima, FR and FR Mobile behaviour is unchanged.",
+    "**Unchanged core.** Make Lists, season-wise CB dashboards, Lands & Crops, Knowledge, Crop Management Sync, Magazines, Reports, Tour Diary, Backup & Restore, activation and all 93 built-in crop guides work as before."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.55/AEO-Agri-Suite-v1.3.55.apk",
-  "size": 931719
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.56/AEO-Agri-Suite-v1.3.56.apk",
+  "size": 935715
 }
