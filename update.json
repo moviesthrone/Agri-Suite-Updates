@@ -1,12 +1,12 @@
 {
-  "version": "1.3.54",
+  "version": "1.3.55",
   "notes": [
-    "**Make Lists: Upload Proforma or Create Proforma.** Make Lists starts with two clear choices. Upload Proforma keeps the existing Excel template flow; Create Proforma lets you enter a list name and pick columns, then search by PPB or farmer name/village, select farmers and save the proforma.",
-    "**Saved Proformas with Edit.** Created proformas are saved on the phone and listed under Saved Proformas. After reopening Make Lists or the app, tap **Edit** to reopen the same proforma with its name, columns and selected farmers restored, then **Update List** (or generate Excel / delete).",
-    "**PPB / Farmer search in Make Lists.** The farmer search card now shows father name, village, mandal, PPB and mobile, and keeps selections across searches.",
-    "**Farmer Registry tab.** A separate **🪪 Farmer Registry** home tab is added with the upload area for Farmer Registry (Farmer ID) details and pending unclaimed buckets. Data display details will be added after discussion.",
-    "**Unchanged core.** Make Lists Excel export, season-wise CB dashboards, Lands & Crops single-card survey view, season colours, father name in search results, Knowledge chips, Crop Management, Magazines, Reports, Tour Diary, Backup & Restore, activation and all 93 built-in crop guides work as before."
+    "**Farmer Registry is a separate module.** Removed from the Home Work/Knowledge tab bar. It now has its own wide module tile in the Work panel and its own bottom navigation item (**🪪 Registry**), plus a shortcut in Menu → Go to.",
+    "**Central Import menu.** Mini CB & RB no longer has Import buttons in the header or empty state; the empty state points to **☰ Menu → 📥 Import**. Menu now has an **Import** section with one tap opening the full import chooser: RB, CB, Bima, Farmer Registry (FR), FR Mobile and Restore from Backup.",
+    "**Import navigation.** After importing RB/CB/Bima the app lands in Mini CB & RB; after importing FR / FR Mobile it lands in the Farmer Registry module.",
+    "**Farmer Registry screen.** The module points to Menu → Import for Farmer Registry / FR Mobile upload; imported Farmer ID wise pending unclaimed bucket details will be added after the format is finalised.",
+    "**Unchanged core.** Make Lists Upload/Create Proforma and Saved Proformas, season-wise CB dashboards, Lands & Crops single-card surveys, season colours, father name in search results, Knowledge chips, Crop Management, Magazines, Reports, Tour Diary, Backup & Restore, activation and all 93 built-in crop guides work as before."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.54/AEO-Agri-Suite-v1.3.54.apk",
-  "size": 931235
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.55/AEO-Agri-Suite-v1.3.55.apk",
+  "size": 931719
 }
