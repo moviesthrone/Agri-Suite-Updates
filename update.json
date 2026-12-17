@@ -1,15 +1,10 @@
 {
-  "version": "1.3.56",
+  "version": "1.3.57",
   "notes": [
-    "**Two new import types in ☰ Menu → 📥 Import.** **📦 Unclaimed Buckets** and **✅ Claimed Buckets** are added to the import chooser and to the Farmer Registry quick upload buttons. Both support one or many files at a time.",
-    "**Unclaimed Buckets.** Rows are grouped by **Unique ID** into one farmer, all survey numbers are kept, and repeated survey rows are removed. PPB mapping checks an **exact Survey Number match first**, then falls back to **Farmer Name + Father Name**. Farmers with no match are kept and flagged as PPB not mapped; multiple survey matches without a name/father tie-break are flagged ambiguous.",
-    "**Claimed Buckets (final list).** Rows are grouped by **Unique ID** and the **last column is treated as Farmer ID** when no Farmer ID header is detected. The Farmer ID is bridged through the imported **FR Mobile** file to get the mobile number and PPB; RB/Bima abstracts are then mapped using that PPB. A claimed row whose Farmer ID is not in FR Mobile is kept and flagged **Not found in FR Mobile**.",
-    "**Mobile check.** For claimed farmers, the FR Mobile number is compared with the RB/Bima phone and shown as **Mobile ✓**, **Mobile mismatch**, **No phone data** or **No FR Mobile number**.",
-    "**Complete farmer abstract.** Both lists show Unique ID, Farmer ID, names, surveys, PPB, village/mandal/district, Rythu Bharosa land extent, non-arable / arable / fallow / payable extent, Rythu Bandhu credited status, amount / balance / DBT amount, land-wise survey details, Bima Aadhaar, Bima phone, address and **nominee mobile only** (no nominee name).",
-    "**On-screen lists and Excel export.** The Farmer Registry view has **Claimed (Final)** and **Unclaimed** tabs with summary counts, search, status filters and expandable farmer cards. **Excel** exports a workbook with **Summary**, **Claimed Final** and **Unclaimed** sheets to `AEO_Agri_Suite/Farmer Registry`.",
-    "**Bucket imports never create ghost farmers.** Unclaimed / Claimed rows are stored as raw imports for the report only; existing RB, CB, Bima, FR and FR Mobile behaviour is unchanged.",
-    "**Unchanged core.** Make Lists, season-wise CB dashboards, Lands & Crops, Knowledge, Crop Management Sync, Magazines, Reports, Tour Diary, Backup & Restore, activation and all 93 built-in crop guides work as before."
+    "**Exact Survey Number match first.** Unclaimed Buckets now checks the full survey text exactly against CB survey numbers, keeping slashes and letters intact. For example, an unclaimed survey `1009/K/K/1/1/1` maps to CB survey `1009/K/K/1/1/1` immediately and fills the PPB.",
+    "**No compact-number collision.** A different survey such as `1009/KK/1/1/1` no longer makes the exact `1009/K/K/1/1/1` match ambiguous. Exact survey is tier 1; base survey exact is tier 2; compact spacing/case fallback is tier 3; Farmer Name + Father Name remains the final fallback.",
+    "**Unchanged from 1.3.56.** Bucket imports, Unique ID grouping, FR Mobile bridge with missing flag, mobile match/mismatch check, RB/Bima abstract with nominee mobile only, on-screen Claimed/Unclaimed tabs and Excel export all work as before."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.56/AEO-Agri-Suite-v1.3.56.apk",
-  "size": 935715
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.57/AEO-Agri-Suite-v1.3.57.apk",
+  "size": 936011
 }
