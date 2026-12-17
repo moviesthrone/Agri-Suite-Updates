@@ -1,13 +1,12 @@
 {
-  "version": "1.3.53",
+  "version": "1.3.54",
   "notes": [
-    "**One survey number, one card.** Lands & Crops no longer shows the same survey number as separate cards for each season. Under one survey number, all seasons and their crops are grouped inside the same card, and each season still has its own checkbox for selection.",
-    "**Season colours.** **Vanakalam + year** is shown in green `#2E7D32` and **Yasangi + year** in amber `#D48806`, in both crop rows and No Crop rows.",
-    "**Father name in search results.** The searched farmer list under Mini RB & CB shows the father name on the second line with village and mandal.",
-    "**Tighter crop sync status.** The last-synced status line in Crop Management no longer has extra top/bottom spacing.",
-    "**Four Knowledge chips.** Knowledge now shows four quick chips in order: **🌾 Agri Crops**, **🥭 Horti Crops**, **🌦️ Special Practices** and **📅 Crop Calendar**, each opening the matching tab.",
-    "**Unchanged core.** Season-wise CB dashboards, No Crop calculation, Crop Management Sync, Magazines, Reports, Tour Diary, Make Lists, Backup & Restore, activation and all 93 built-in crop guides work as before."
+    "**Make Lists: Upload Proforma or Create Proforma.** Make Lists starts with two clear choices. Upload Proforma keeps the existing Excel template flow; Create Proforma lets you enter a list name and pick columns, then search by PPB or farmer name/village, select farmers and save the proforma.",
+    "**Saved Proformas with Edit.** Created proformas are saved on the phone and listed under Saved Proformas. After reopening Make Lists or the app, tap **Edit** to reopen the same proforma with its name, columns and selected farmers restored, then **Update List** (or generate Excel / delete).",
+    "**PPB / Farmer search in Make Lists.** The farmer search card now shows father name, village, mandal, PPB and mobile, and keeps selections across searches.",
+    "**Farmer Registry tab.** A separate **🪪 Farmer Registry** home tab is added with the upload area for Farmer Registry (Farmer ID) details and pending unclaimed buckets. Data display details will be added after discussion.",
+    "**Unchanged core.** Make Lists Excel export, season-wise CB dashboards, Lands & Crops single-card survey view, season colours, father name in search results, Knowledge chips, Crop Management, Magazines, Reports, Tour Diary, Backup & Restore, activation and all 93 built-in crop guides work as before."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.53/AEO-Agri-Suite-v1.3.53.apk",
-  "size": 927039
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.54/AEO-Agri-Suite-v1.3.54.apk",
+  "size": 931235
 }
