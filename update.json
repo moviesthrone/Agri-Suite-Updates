@@ -1,12 +1,13 @@
 {
-  "version": "1.3.52",
+  "version": "1.3.53",
   "notes": [
-    "**Season-wise CB dashboards.** In the Cluster Profile and Village Dashboard, when a village has CB data for more than one season, side-by-side season tabs appear (named with season and year, e.g. **Yasangi 2025-26** / **Vanakalam 2025-26**). Each tab shows its own dashboard totals, crop areas and No Crop area instead of adding all seasons together. If only one season is uploaded, only one dashboard/tab is shown.",
-    "**Season-wise Lands & Crops.** Under each survey number, crop rows are grouped by season and each season has its own checkbox, so a single season of a survey can be selected and totalled separately.",
-    "**No Crop shows its season.** No Crop lines carry the season and year too (e.g. **Vanakalam 2025-26 - No Crop**), so it is clear which season the fallow area belongs to.",
-    "**Correct No Crop calculation.** Rows marked **Updated as No Crop** (in any case or with a hyphen), blank crop rows and survey area not covered by the season's crop rows are all counted as No Crop in the dashboard and profile totals.",
-    "**Unchanged core.** Work / Knowledge tabs, Knowledge Updation, Crop Management Sync, Magazines, Reports, Tour Diary, Make Lists, Backup & Restore, activation and all 93 built-in crop guides work as before."
+    "**One survey number, one card.** Lands & Crops no longer shows the same survey number as separate cards for each season. Under one survey number, all seasons and their crops are grouped inside the same card, and each season still has its own checkbox for selection.",
+    "**Season colours.** **Vanakalam + year** is shown in green `#2E7D32` and **Yasangi + year** in amber `#D48806`, in both crop rows and No Crop rows.",
+    "**Father name in search results.** The searched farmer list under Mini RB & CB shows the father name on the second line with village and mandal.",
+    "**Tighter crop sync status.** The last-synced status line in Crop Management no longer has extra top/bottom spacing.",
+    "**Four Knowledge chips.** Knowledge now shows four quick chips in order: **🌾 Agri Crops**, **🥭 Horti Crops**, **🌦️ Special Practices** and **📅 Crop Calendar**, each opening the matching tab.",
+    "**Unchanged core.** Season-wise CB dashboards, No Crop calculation, Crop Management Sync, Magazines, Reports, Tour Diary, Make Lists, Backup & Restore, activation and all 93 built-in crop guides work as before."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.52/AEO-Agri-Suite-v1.3.52.apk",
-  "size": 926687
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.53/AEO-Agri-Suite-v1.3.53.apk",
+  "size": 927039
 }
