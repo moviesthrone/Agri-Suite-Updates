@@ -1,10 +1,11 @@
 {
-  "version": "1.3.57",
+  "version": "1.3.58",
   "notes": [
-    "**Exact Survey Number match first.** Unclaimed Buckets now checks the full survey text exactly against CB survey numbers, keeping slashes and letters intact. For example, an unclaimed survey `1009/K/K/1/1/1` maps to CB survey `1009/K/K/1/1/1` immediately and fills the PPB.",
-    "**No compact-number collision.** A different survey such as `1009/KK/1/1/1` no longer makes the exact `1009/K/K/1/1/1` match ambiguous. Exact survey is tier 1; base survey exact is tier 2; compact spacing/case fallback is tier 3; Farmer Name + Father Name remains the final fallback.",
-    "**Unchanged from 1.3.56.** Bucket imports, Unique ID grouping, FR Mobile bridge with missing flag, mobile match/mismatch check, RB/Bima abstract with nominee mobile only, on-screen Claimed/Unclaimed tabs and Excel export all work as before."
+    "**Full Survey Number search.** Buckets Excel sheets have separate **Survey Number** (`1009`) and **Sub Survey Number** (`K/K/1/1/1` or `1009/K/K/1/1/1` or `A`) columns. The app was reading only the main number, so sub-divisions never matched CB and many farmers became ambiguous. It now builds the complete survey (`1009/K/K/1/1/1`, `1001-b/A`, `1074/D/1`) and searches CB with that exact full number.",
+    "**Portal headers auto-detected.** `Bucket ID` maps to Unique ID, `Identifier Name` maps to Father Name, and `Survey Number` + `Sub Survey Number` map to the full survey for both Unclaimed and Claimed Buckets.",
+    "**Exact header priority.** Exact column matches now always win over partial matches, so Claimed Buckets picks `Bucket ID` as Unique ID and the last column as Farmer ID correctly.",
+    "**Unchanged from 1.3.57.** Exact survey first, then base survey, then compact fallback, then Farmer Name + Father Name. FR Mobile bridge/missing flag, mobile check, RB/Bima abstract and Excel export work as before."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.57/AEO-Agri-Suite-v1.3.57.apk",
-  "size": 936011
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.58/AEO-Agri-Suite-v1.3.58.apk",
+  "size": 936507
 }
