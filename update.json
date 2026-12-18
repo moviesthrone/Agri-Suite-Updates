@@ -1,12 +1,11 @@
 {
-  "version": "1.3.61",
+  "version": "1.3.62",
   "notes": [
-    "**New Passbook Farmer detection.** If an Unclaimed Bucket row has Farmer Name + Father/Identifier Name, but the survey-matched CB / Rythu Bharosa farmer has a missing or different name, the row is marked **New Passbook Farmer** instead of mapping the old farmer's PPB. Same survey number is not treated as proof of the same farmer.",
-    "**No wrong PPB mapping.** The purchase / gift deed / inheritance case (same survey, different names) no longer gets the existing farmer's PPB. New Passbook rows keep bucket surveys, village and other bucket fields only.",
-    "**FR Pending New Passbook Farmers Excel.** Unclaimed tab now has a separate **New Passbook Excel** button. It saves `FR_Pending_New_Passbook_Farmers_YYYY-MM-DD.xlsx` in `AEO_Agri_Suite/Farmer Registry` with sheet `FR Pending New Passbook Farmers`, including **Village** column and only New Passbook rows.",
-    "**Registry filters and summary.** Added **New Passbook Farmers** filter/count card; summary \"PPB not mapped\" includes New Passbook rows, unmapped and ambiguous.",
-    "**Unchanged:** exact survey + matching-name mapping, name+father fallback with survey tie-break, Village column/export, Unmapped Excel, FR Mobile bridge/mobile check and all earlier modules."
+    "**Village-wise Farmer Registry downloads.** A new **Village** selector appears with the Farmer Registry search/filter tools. Choose a village to filter the list and scope **Excel**, **Map కానివి Excel / Unmapped Excel**, and **New Passbook Excel** to that village. The saved file name includes the village (for example `Farmer_Registry_Unmapped_<Village>_YYYY-MM-DD.xlsx` or `FR_Pending_New_Passbook_Farmers_<Village>_YYYY-MM-DD.xlsx`).",
+    "**Village summary in Excel.** The Farmer Registry workbook Summary sheet records the selected village, and its counts match the village-scoped sheets.",
+    "**Recent imports moved to Import chooser.** Mini CB & RB search screen no longer shows the Recent imports / Manage card. Open ☰ Menu → 📥 Import to see recent imports (last 4) and Manage / delete options inside the import chooser.",
+    "**Unchanged:** New Passbook Farmer classification, separate FR Pending New Passbook Farmers Excel with Village column, unmapped Excel, exact survey/name matching, FR Mobile bridge/mobile check and all earlier modules."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.61/AEO-Agri-Suite-v1.3.61.apk",
-  "size": 938051
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.62/AEO-Agri-Suite-v1.3.62.apk",
+  "size": 938799
 }
