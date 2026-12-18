@@ -1,12 +1,12 @@
 {
-  "version": "1.3.59",
+  "version": "1.3.60",
   "notes": [
-    "**Telugu Farmer Name + Father combined key.** CB/farmer records are indexed with the combined key `name-father` (normalized Telugu name + father/identifier name, e.g. `మామిడిపల్లి రమేష్` + `రాజయ్య`). When survey mapping fails or stays ambiguous, Unclaimed Buckets maps PPB using this combined key.",
-    "**Survey narrows duplicate name+father matches.** If more than one CB farmer shares the same Telugu name+father, survey numbers decide which single farmer matches. If still more than one farmer matches, the row is kept and marked Ambiguous.",
-    "**CB now keeps FatherName.** CB import mapping includes `father` and `fatherTel`, so CB `FarmerName` + `FatherName` can form the same combined key. Existing RB/Bima/FR father data is also used.",
-    "**New match label.** Rows resolved with name+father (and survey tie-break) show the match method in the list and Excel export.",
-    "**Unchanged from 1.3.58.** Exact full survey number match (Survey Number + Sub Survey Number), FR Mobile bridge/missing flag, mobile check, RB/Bima abstract and Excel export work as before."
+    "**Village in Farmer Registry report.** Unclaimed/Claimed Bucket header mapping now detects `Village Name` (and `Village`/`Gram` aliases) and stores it with the bucket row. The report card and Excel `Village` column show the franchise village from RB/Bima or the uploaded bucket row.",
+    "**Unmapped Excel download.** On the Unclaimed tab, a dedicated **Map కానివి Excel / Unmapped Excel** button saves `Farmer_Registry_Unmapped_YYYY-MM-DD.xlsx` in `AEO_Agri_Suite/Farmer Registry` with only not-mapped rows (unmapped + ambiguous), including Village and all export columns.",
+    "**Exact header matching fix.** `Village Name` now correctly wins over the near match `Village LGD Code`; exact headers always outrank partial headers.",
+    "**Re-import note.** Bucket files imported before 1.3.60 did not store Village. Delete the old bucket import in Manage/Import and import the file again to show Village in the report.",
+    "**Unchanged:** full survey join, Telugu name+father fallback and survey tie-break, FR Mobile bridge/mobile check, RB/Bima abstract and all earlier modules work as before."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.59/AEO-Agri-Suite-v1.3.59.apk",
-  "size": 936991
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.60/AEO-Agri-Suite-v1.3.60.apk",
+  "size": 937311
 }
