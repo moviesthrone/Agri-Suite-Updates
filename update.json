@@ -1,12 +1,13 @@
 {
-  "version": "1.3.64",
+  "version": "1.3.65",
   "notes": [
-    "**One Excel button with a chooser and row counts.** Farmer Registry now has a single **Excel** button showing the scoped row count. Tapping it opens a compact menu with **Full Farmer Registry**, **Map కానివి Excel / Unmapped** and **New Passbook Excel**, each with its available row count and disabled when there are no rows. Export behavior and filenames are unchanged (still village-scoped and saved in the Farmer Registry folder).",
-    "**Village dropdown counts.** Every village option now shows how many bucket rows belong to it, and **All villages** shows the overall total.",
-    "**Active filter chips with Reset.** Selected village, status filter and search text appear as removable chips below the tools, with a **Reset** chip that clears all of them at once. Chips update as you search, filter, switch villages or change tabs.",
-    "**Recent imports with details and actions.** Inside ☰ Menu → 📥 Import, each recent import now shows import type, date, rows, farmers and lands, plus **Re-import** and **Delete** buttons. Delete asks for inline confirmation before removing that import and rebuilding the registry.",
-    "**Unchanged:** activation expiry fixes from 1.3.63, New Passbook Farmer classification, village-scoped Excel downloads and all earlier modules."
+    "**Crop screen polish.** Tabs renamed to **Agri Crops** / **Horti Crops**, the **Last sync** line has tighter spacing above and below, and crop list cards are shorter so more crops fit on screen.",
+    "**Menu drawer polish.** Narrower menu width, working menu scroll (sections no longer shrink), shorter option heights and the **Registry** tile renamed to **Farmer Registry**.",
+    "**Import chooser cleanup.** **Unclaimed Buckets** and **Claimed Buckets** cards are removed from ☰ Menu → 📥 Import. Choosing **Farmer Registry (FR)** now auto-detects Unclaimed / Claimed Bucket files and shows their mapping fields; the Farmer Registry screen keeps its bucket quick-upload buttons.",
+    "**Magazines open faster.** The magazine feed paints cached items immediately, then refreshes the download-folder file list in the background.",
+    "**Exit confirmation.** Pressing Back on the home screen now shows an **Exit app?** confirmation dialog (Exit / Cancel) instead of closing immediately.",
+    "**Unchanged:** activation expiry fixes, Farmer Registry exports and counts, offline behavior, crop guide content sync and all earlier modules."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.64/AEO-Agri-Suite-v1.3.64.apk",
-  "size": 941579
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.65/AEO-Agri-Suite-v1.3.65.apk",
+  "size": 943547
 }
