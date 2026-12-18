@@ -1,13 +1,12 @@
 {
-  "version": "1.3.65",
+  "version": "1.3.66",
   "notes": [
-    "**Crop screen polish.** Tabs renamed to **Agri Crops** / **Horti Crops**, the **Last sync** line has tighter spacing above and below, and crop list cards are shorter so more crops fit on screen.",
-    "**Menu drawer polish.** Narrower menu width, working menu scroll (sections no longer shrink), shorter option heights and the **Registry** tile renamed to **Farmer Registry**.",
-    "**Import chooser cleanup.** **Unclaimed Buckets** and **Claimed Buckets** cards are removed from ☰ Menu → 📥 Import. Choosing **Farmer Registry (FR)** now auto-detects Unclaimed / Claimed Bucket files and shows their mapping fields; the Farmer Registry screen keeps its bucket quick-upload buttons.",
-    "**Magazines open faster.** The magazine feed paints cached items immediately, then refreshes the download-folder file list in the background.",
-    "**Exit confirmation.** Pressing Back on the home screen now shows an **Exit app?** confirmation dialog (Exit / Cancel) instead of closing immediately.",
-    "**Unchanged:** activation expiry fixes, Farmer Registry exports and counts, offline behavior, crop guide content sync and all earlier modules."
+    "**Home Page — Cluster Profiles.** The home dashboard now shows five concise cluster abstract cards: **Crop Booking (CB)**, **Rythu Bharosa (RB)**, **Farmer Registry**, **Crops — Season wise** and **Classification**. A **Village** selector filters the whole cluster abstract and the Farmer Registry card for the chosen village. The existing home tabs and all module cards below remain exactly as before, and the village-wise detailed accordion is still available under the cluster cards.",
+    "**Farmer Registry — remarks and status on every entry.** Every Claimed and Unclaimed entry now has a **Remarks** box and a status mark (**Pending**, **⚰ Dead**, **✅ Registry completed**, **📝 Other**) inside its card. Changes save automatically to the app's internal database (and are included in app backup, restore and Google Drive sync), reload when you come back, and appear as chips on the entry.",
+    "**Filters, counts and Excel columns.** The registry summary now shows counts for remarks, dead-marked and registry-completed entries, and the registry filter adds **📝 With remarks** and **⚰ Dead**. Excel exports now include **Mark** and **Remarks** columns; the Farmer Registry home cluster card also summarises remarks, dead and completed counts.",
+    "**Aadhaar lookup on TLFR.** Claimed and Unclaimed entries show the **Aadhaar number from Bima data** (also visible on the collapsed entry line) with **Copy** and **Check Aadhaar on TLFR** buttons. The TLFR button copies the Aadhaar and opens `https://tlfr.agristack.gov.in/farmer-registry-tl/#/checkEnrolmentStatus` in the phone browser through a new safe native `openExternal` bridge.",
+    "**Unchanged:** activation expiry fixes, offline behavior, Farmer Registry mapping/counts and New Passbook logic, crop guide content sync, magazines and all earlier modules."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.65/AEO-Agri-Suite-v1.3.65.apk",
-  "size": 943547
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.66/AEO-Agri-Suite-v1.3.66.apk",
+  "size": 949235
 }
