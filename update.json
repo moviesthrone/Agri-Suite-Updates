@@ -1,11 +1,12 @@
 {
-  "version": "1.3.63",
+  "version": "1.3.64",
   "notes": [
-    "**Activation expiry now locks properly.** The expiry day stored in the signed code is treated as the **first invalid UTC day**, not an extra inclusive day. A 1-day code (`--days 1` or Keygen \"Days from today\" = 1) is valid on the UTC day it is generated and expires at the next UTC midnight. This also locks codes generated with the earlier one-day setting that were still working a day later.",
-    "**Already-open app locks at expiry.** The in-memory activation cache is now only valid for the current UTC day. On resume (`onResume`) and every 15 seconds while visible, the app re-checks the saved code and reloads the activation screen as soon as it is expired. Previously the process kept the first \"activated\" result until Android killed it.",
-    "**Generator fixes for \"Valid through date\".** Keygen v2.1 (private) and `tools/aeo-license.py` now store the **next UTC day** internally for a last-valid date, so `--expires 2027-12-31` stays valid through 2027-12-31. `--days N` covers N UTC days including today. Fixed-date codes generated before this fix are valid until the day before their chosen date under the corrected app.",
-    "**New Passbook Farmers, village-wise downloads and moved Recent imports** from 1.3.62 are unchanged."
+    "**One Excel button with a chooser and row counts.** Farmer Registry now has a single **Excel** button showing the scoped row count. Tapping it opens a compact menu with **Full Farmer Registry**, **Map కానివి Excel / Unmapped** and **New Passbook Excel**, each with its available row count and disabled when there are no rows. Export behavior and filenames are unchanged (still village-scoped and saved in the Farmer Registry folder).",
+    "**Village dropdown counts.** Every village option now shows how many bucket rows belong to it, and **All villages** shows the overall total.",
+    "**Active filter chips with Reset.** Selected village, status filter and search text appear as removable chips below the tools, with a **Reset** chip that clears all of them at once. Chips update as you search, filter, switch villages or change tabs.",
+    "**Recent imports with details and actions.** Inside ☰ Menu → 📥 Import, each recent import now shows import type, date, rows, farmers and lands, plus **Re-import** and **Delete** buttons. Delete asks for inline confirmation before removing that import and rebuilding the registry.",
+    "**Unchanged:** activation expiry fixes from 1.3.63, New Passbook Farmer classification, village-scoped Excel downloads and all earlier modules."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.63/AEO-Agri-Suite-v1.3.63.apk",
-  "size": 939475
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.64/AEO-Agri-Suite-v1.3.64.apk",
+  "size": 941579
 }
