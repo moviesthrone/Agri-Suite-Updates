@@ -1,12 +1,12 @@
 {
-  "version": "1.3.60",
+  "version": "1.3.61",
   "notes": [
-    "**Village in Farmer Registry report.** Unclaimed/Claimed Bucket header mapping now detects `Village Name` (and `Village`/`Gram` aliases) and stores it with the bucket row. The report card and Excel `Village` column show the franchise village from RB/Bima or the uploaded bucket row.",
-    "**Unmapped Excel download.** On the Unclaimed tab, a dedicated **Map కానివి Excel / Unmapped Excel** button saves `Farmer_Registry_Unmapped_YYYY-MM-DD.xlsx` in `AEO_Agri_Suite/Farmer Registry` with only not-mapped rows (unmapped + ambiguous), including Village and all export columns.",
-    "**Exact header matching fix.** `Village Name` now correctly wins over the near match `Village LGD Code`; exact headers always outrank partial headers.",
-    "**Re-import note.** Bucket files imported before 1.3.60 did not store Village. Delete the old bucket import in Manage/Import and import the file again to show Village in the report.",
-    "**Unchanged:** full survey join, Telugu name+father fallback and survey tie-break, FR Mobile bridge/mobile check, RB/Bima abstract and all earlier modules work as before."
+    "**New Passbook Farmer detection.** If an Unclaimed Bucket row has Farmer Name + Father/Identifier Name, but the survey-matched CB / Rythu Bharosa farmer has a missing or different name, the row is marked **New Passbook Farmer** instead of mapping the old farmer's PPB. Same survey number is not treated as proof of the same farmer.",
+    "**No wrong PPB mapping.** The purchase / gift deed / inheritance case (same survey, different names) no longer gets the existing farmer's PPB. New Passbook rows keep bucket surveys, village and other bucket fields only.",
+    "**FR Pending New Passbook Farmers Excel.** Unclaimed tab now has a separate **New Passbook Excel** button. It saves `FR_Pending_New_Passbook_Farmers_YYYY-MM-DD.xlsx` in `AEO_Agri_Suite/Farmer Registry` with sheet `FR Pending New Passbook Farmers`, including **Village** column and only New Passbook rows.",
+    "**Registry filters and summary.** Added **New Passbook Farmers** filter/count card; summary \"PPB not mapped\" includes New Passbook rows, unmapped and ambiguous.",
+    "**Unchanged:** exact survey + matching-name mapping, name+father fallback with survey tie-break, Village column/export, Unmapped Excel, FR Mobile bridge/mobile check and all earlier modules."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.60/AEO-Agri-Suite-v1.3.60.apk",
-  "size": 937311
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.61/AEO-Agri-Suite-v1.3.61.apk",
+  "size": 938051
 }
