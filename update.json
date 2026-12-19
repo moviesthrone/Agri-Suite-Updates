@@ -1,17 +1,10 @@
 {
-  "version": "1.3.69",
+  "version": "1.3.70",
   "notes": [
-    "**Unclaimed data analysis — approved 6-step pipeline.**",
-    "1. **Remove duplicates by Unique ID** from the raw Unclaimed Excel. Raw rows, unique rows and duplicates removed are reported, and duplicate groups merge their survey numbers. Rows without a Unique ID fall back to Farmer Name + Father Name.",
-    "2. **Raw Pending** count is shown with the village-wise abstract and list.",
-    "3. **CB → PPB mapping** uses the **SurveyNo column only** (never `BaseSurveyNo`), with exact SurveyNo first, compact SurveyNo second, then Name + Father fallback.",
-    "4. Rows that are **not PPB-mapped** are separated as **New Passbook FR Pending** (including rows that need manual review). Their village-wise abstract and list are shown.",
-    "5. For **PPB-mapped** rows, **PPB is the unique ID** and the **FR Mobile** data is checked for a **Farmer ID**. A Farmer ID found in FR Mobile means **FR Completed**; the CB Farmer ID is shown separately and is not treated as FR completion. Missing FR Mobile rows, missing Farmer IDs and conflicting Farmer IDs for the same PPB are kept pending with a clear reason.",
-    "6. PPB-mapped rows without an FR Mobile Farmer ID become the actual **Old FR Pending** list.",
-    "**New stage buttons, filters, cards and Excel exports.** Unclaimed tabs show Raw Pending → Unique Pending → PPB Mapped → New Passbook FR Pending → FR Completed → Old FR Pending, with filters for every stage and new Excel downloads: **PPB Mapped**, **FR Completed**, **Old FR Pending** and **New Passbook FR Pending**. Every export follows the selected village and its filename includes the village.",
-    "**Village-wise abstract expanded.** The abstract now shows Claimed, Raw rows, Unclaimed, Mapped, New Passbook, FR Completed and Old FR Pending per village. Rows with a blank village are kept in an **Unknown village** bucket so no pending farmer is lost.",
-    "**Unchanged:** CB SurveyNo-only mapping rules, New Passbook rules, Home Cluster Profiles, registry remarks/status, Aadhaar + TLFR lookup, activation expiry fixes, offline behavior, crop guide content sync, magazines and all earlier modules."
+    "**No more \"Unknown village\" bucket in Farmer Registry.** Unclaimed rows now take their village directly from the uploaded unclaimed Excel **Village** / **Village Name** column. The CB / land village is used only when that column is empty.",
+    "**Village-wise abstract, list and exports now follow the unclaimed Excel village.** Rows are grouped under their real village names, and the village dropdown, abstract counts and Excel filenames use the same value.",
+    "**Unchanged:** the Unclaimed 6-step pipeline (dedupe by Unique ID, raw pending, CB SurveyNo-only PPB mapping, New Passbook FR Pending, FR Mobile Farmer ID check, FR Completed / Old FR Pending), Home Cluster Profiles, registry remarks/status, Aadhaar + TLFR lookup, activation expiry fixes, offline behavior and crop content sync."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.69/AEO-Agri-Suite-v1.3.69.apk",
-  "size": 955483
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.70/AEO-Agri-Suite-v1.3.70.apk",
+  "size": 955323
 }
