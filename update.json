@@ -1,11 +1,17 @@
 {
-  "version": "1.3.75",
+  "version": "1.3.76",
   "notes": [
-    "**One village for both spellings.** `VADDYARAM` (CB, RB, Rythu Bima and FR Mobile Excels) and `ODDYARAM` (Claimed and Unclaimed Bucket Excels) now resolve to the same village, displayed as **VADDYARAM**. Spacing, case and punctuation differences are ignored, and every other village name is left unchanged.",
-    "**Unified across the whole app.** The merge applies to cached farmer and land records, the Farmer Registry Claimed and Unclaimed tabs, the village dropdown and village-wise abstract, duplicate/conflict checks, Home village filter and card counts, search, cluster profiles, village dashboard, reports and Excel exports.",
-    "**No false village conflict.** Unclaimed duplicate rows under either spelling stay merged and no longer raise a village conflict or split the village list.",
-    "**Unchanged:** unclaimed Unique ID dedupe, the unclaimed Excel Village column as the authoritative village (CB/land fallback only when it is empty, no FR Excel village lookup), CB SurveyNo-only PPB mapping with Farmer Name/Father fallback, FR Mobile PPB→Farmer ID completion, Old/New PPB pending split, the 1.3.74 Home card and Farmer Registry UI layout (Upload Claimed / Upload Unclaimed Buckets only, Claimed tab 3 stats + village table, Unclaimed tab 6 stats + list), registry remarks/status, Aadhaar + TLFR lookup, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
+    "**Unclaimed tab first; Claimed second.** The Farmer Registry opens on the **Unclaimed** tab by default, with the **Claimed** tab next to it.",
+    "**Simpler Claimed tab.** Claimed rows are a plain list with **Farmer ID**; remarks and mark controls are removed from claimed rows and claimed Excel export has no Mark/Remarks columns.",
+    "**Unclaimed rows grouped clearly.**",
+    "**Actual Pending** (`Old PPB FR Pending` + `New PPB FR Pending`) is the working list: opening a row immediately shows an **Overview** box with **Aadhaar, PPB, Mobile, RB status, Crop, Status and Bima Address**, and the **Remarks** dropdown + details box sit inside that same Overview area.",
+    "**FR Completed** rows are simple list cards without remarks controls.",
+    "**Nine remark options.** Dead, Sold-out, NRI, Non resident of Village, Mobile Number Not Available Or Wrong Number, Land Less than 3 gunta, Not Interested, Not Applied For Rythubharosa and Others (with free-text details). Remarks remain stored in the existing registry meta store and appear in the Unclaimed export.",
+    "**Old screenshot filter dropdown removed.** The `registry-filter` dropdown (All / Raw Pending / PPB mapped / New Passbook FR Pending / Old FR Pending / FR Completed / PPB not mapped / Ambiguous / New Passbook Farmers / FR Mobile conflict / With remarks / Dead) is removed; village, search and Reset chips remain.",
+    "**Exports carry full farmer details.** Old FR Pending, New Passbook FR Pending, Actual Pending (new export option) and total pipeline/new-passbook Excel sheets include **Aadhaar, PPB, Mobile, RB status, Crop, Status and Bima Address**; FR Completed and Claimed still export only their requested columns.",
+    "**Village-wise abstract on Unclaimed too.** The Unclaimed tab now shows a **Village wise Unclaimed Abstract** with Unclaimed Pending, Actual Pending, Old PPB Pending, New PPB Pending and Completed FR counts per village, alongside the Claimed tab's **Village wise Claimed As Per FR** report.",
+    "**Unchanged:** unclaimed Unique ID dedupe, unclaimed Excel Village column as the authoritative village (CB/land fallback only when empty, no FR Excel village lookup), CB SurveyNo-only PPB mapping with Farmer Name + Father fallback, FR Mobile PPB→Farmer ID completion, village spelling alias merge (VADDYARAM/ODDYARAM), activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.75/AEO-Agri-Suite-v1.3.75.apk",
-  "size": 956971
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.76/AEO-Agri-Suite-v1.3.76.apk",
+  "size": 959279
 }
