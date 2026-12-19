@@ -1,10 +1,17 @@
 {
-  "version": "1.3.70",
+  "version": "1.3.72",
   "notes": [
-    "**No more \"Unknown village\" bucket in Farmer Registry.** Unclaimed rows now take their village directly from the uploaded unclaimed Excel **Village** / **Village Name** column. The CB / land village is used only when that column is empty.",
-    "**Village-wise abstract, list and exports now follow the unclaimed Excel village.** Rows are grouped under their real village names, and the village dropdown, abstract counts and Excel filenames use the same value.",
-    "**Unchanged:** the Unclaimed 6-step pipeline (dedupe by Unique ID, raw pending, CB SurveyNo-only PPB mapping, New Passbook FR Pending, FR Mobile Farmer ID check, FR Completed / Old FR Pending), Home Cluster Profiles, registry remarks/status, Aadhaar + TLFR lookup, activation expiry fixes, offline behavior and crop content sync."
+    "**Removed the wrong FR Excel village fallback.** Village no longer gets pulled from Farmer Registry (`fr`) Excel records.",
+    "**Unclaimed Excel Village column is the source of village.** New Passbook FR Pending rows take the village name from the uploaded unclaimed Excel's **Village** column. Only if that column is empty does the mapped CB/land village act as fallback.",
+    "**Approved pipeline order unchanged and confirmed:**",
+    "1. Dedupe raw unclaimed rows by Unique ID and report Raw Pending.",
+    "2. Map PPB from the **CB Excel** using SurveyNo (SurveyNo column only) and Farmer Name + Father Name.",
+    "3. Non-PPB-mapped rows become **New Passbook FR Pending**.",
+    "4. For PPB-mapped rows, check **FR Mobile** using PPB as unique ID to get the **Farmer ID** → **FR Completed**; remaining mapped rows are **Old FR Pending**.",
+    "**Header recognition fix kept:** Revenue Village, Gram Panchayat / Panchayat, Habitation, Locality, Village/Ward and Telugu `గ్రామం` / `పల్లె` / `విలేజ్` headers map to Village, so the unclaimed Excel Village column is read correctly.",
+    "**Existing data:** if an earlier unclaimed upload used an unrecognised Village header, re-upload that unclaimed Excel once after installing this build so its Village column maps.",
+    "**Unchanged:** village-wise abstract/list scoping, Home Cluster Profiles, registry remarks/status, Aadhaar + TLFR lookup, activation expiry fixes, offline behavior and crop content sync."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.70/AEO-Agri-Suite-v1.3.70.apk",
-  "size": 955323
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.72/AEO-Agri-Suite-v1.3.72.apk",
+  "size": 955839
 }
