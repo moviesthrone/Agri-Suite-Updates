@@ -1,18 +1,11 @@
 {
-  "version": "1.3.74",
+  "version": "1.3.75",
   "notes": [
-    "**Home Farmer Registry card: seven boxes in two rows.**",
-    "Row 1: **Claimed As Per FR**, **Completed From Unclaimed Buckets**, **Total Claimed (1+2)**.",
-    "Row 2: **Pending As per FR (Unclaimed)** (`After removing duplicates (Excel)`), **Actual Pending** (`After Excludes Completed`), **Old PPB FR Pending**, **New PPB FR Pending**.",
-    "The old extra Home metric/remark rows are removed from this card; the selected Home village filter still narrows all seven boxes.",
-    "**Farmer Registry UI simplified.**",
-    "Upload area now offers only **Upload Claimed** and **Upload Unclaimed Buckets**, with the caption **Download Excels from tlfr.agristack.gov.in site and Import here**.",
-    "Tabs appear above the reports; the old 6-step pipeline strip is removed from the primary view.",
-    "**Claimed tab: only the requested reports.** It shows the three claimed stat boxes and the **Village wise Claimed As Per FR** table with **Claimed As Per FR**, **Completed From Unclaimed Buckets** and **Total Claimed (1+2)** columns, followed by the claimed list. FR Mobile mapping/status chips, sections, filters and export columns are removed from the Claimed report and claimed Excel sheet.",
-    "**Unclaimed tab: six requested stats and the list.** It shows **UnClaimed FR Pending As Per FR site**, **PPB Mapped From CB Data**, **Already Completed in UnClaimed**, **Actual Pending FR**, **Old PPB FR Pending** and **New PPB FR Pending**, with the existing village filter, search, list filters, remarks and exports. The village-wise claimed table is hidden on this tab.",
-    "**Counts reconcile with the approved pipeline semantics:** `Total Claimed (1+2) = Claimed As Per FR + Completed From Unclaimed Buckets`; `Actual Pending = Pending As per FR (Unclaimed) − Already Completed in UnClaimed` = `Old PPB FR Pending + New PPB FR Pending`.",
-    "**Unchanged:** unclaimed Unique ID dedupe, unclaimed Excel Village column as the authoritative village (CB/land fallback only when empty, no FR Excel village lookup), CB SurveyNo-only PPB mapping with Farmer Name + Father fallback, FR Mobile PPB→Farmer ID completion, registry remarks/status, Aadhaar + TLFR lookup, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
+    "**One village for both spellings.** `VADDYARAM` (CB, RB, Rythu Bima and FR Mobile Excels) and `ODDYARAM` (Claimed and Unclaimed Bucket Excels) now resolve to the same village, displayed as **VADDYARAM**. Spacing, case and punctuation differences are ignored, and every other village name is left unchanged.",
+    "**Unified across the whole app.** The merge applies to cached farmer and land records, the Farmer Registry Claimed and Unclaimed tabs, the village dropdown and village-wise abstract, duplicate/conflict checks, Home village filter and card counts, search, cluster profiles, village dashboard, reports and Excel exports.",
+    "**No false village conflict.** Unclaimed duplicate rows under either spelling stay merged and no longer raise a village conflict or split the village list.",
+    "**Unchanged:** unclaimed Unique ID dedupe, the unclaimed Excel Village column as the authoritative village (CB/land fallback only when it is empty, no FR Excel village lookup), CB SurveyNo-only PPB mapping with Farmer Name/Father fallback, FR Mobile PPB→Farmer ID completion, Old/New PPB pending split, the 1.3.74 Home card and Farmer Registry UI layout (Upload Claimed / Upload Unclaimed Buckets only, Claimed tab 3 stats + village table, Unclaimed tab 6 stats + list), registry remarks/status, Aadhaar + TLFR lookup, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.74/AEO-Agri-Suite-v1.3.74.apk",
-  "size": 956299
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.75/AEO-Agri-Suite-v1.3.75.apk",
+  "size": 956971
 }
