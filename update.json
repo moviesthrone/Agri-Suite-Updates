@@ -1,17 +1,13 @@
 {
-  "version": "1.3.72",
+  "version": "1.3.73",
   "notes": [
-    "**Removed the wrong FR Excel village fallback.** Village no longer gets pulled from Farmer Registry (`fr`) Excel records.",
-    "**Unclaimed Excel Village column is the source of village.** New Passbook FR Pending rows take the village name from the uploaded unclaimed Excel's **Village** column. Only if that column is empty does the mapped CB/land village act as fallback.",
-    "**Approved pipeline order unchanged and confirmed:**",
-    "1. Dedupe raw unclaimed rows by Unique ID and report Raw Pending.",
-    "2. Map PPB from the **CB Excel** using SurveyNo (SurveyNo column only) and Farmer Name + Father Name.",
-    "3. Non-PPB-mapped rows become **New Passbook FR Pending**.",
-    "4. For PPB-mapped rows, check **FR Mobile** using PPB as unique ID to get the **Farmer ID** → **FR Completed**; remaining mapped rows are **Old FR Pending**.",
-    "**Header recognition fix kept:** Revenue Village, Gram Panchayat / Panchayat, Habitation, Locality, Village/Ward and Telugu `గ్రామం` / `పల్లె` / `విలేజ్` headers map to Village, so the unclaimed Excel Village column is read correctly.",
-    "**Existing data:** if an earlier unclaimed upload used an unrecognised Village header, re-upload that unclaimed Excel once after installing this build so its Village column maps.",
-    "**Unchanged:** village-wise abstract/list scoping, Home Cluster Profiles, registry remarks/status, Aadhaar + TLFR lookup, activation expiry fixes, offline behavior and crop content sync."
+    "**Cluster Profile: two main boxes.** The top row now shows only **Total Farmers** and **Total Cultivable Area**, each with a small source label (Farmer records / CB Excel). The extra Lands, Irrigated, Non-irrigated and Non-arable boxes are removed from the main row.",
+    "**Crop Booking (CB) card:** now shows **Season tabs** so CB area can be viewed season-wise. The side button says **Search** and opens the CB & RB search screen.",
+    "**Rythu Bharosa (RB) card:** the side button now says **Reports** and opens the Reports tab directly.",
+    "**Farmer search → Lands & crops:** crop area is shown **season-wise separately** (season heading + that season's crop areas) instead of adding two seasons into one combined crop area. The overview crop area row also shows season-wise figures.",
+    "**Light theme bottom black band fixed:** changing the theme in-app now immediately updates the window background, status bar and navigation bar colours and the WebView background; the light window background matches the page background (#EEF3EE) and the root page paints the theme background.",
+    "**Unchanged:** the Unclaimed 6-step pipeline, CB SurveyNo-only PPB mapping, FR Mobile Farmer ID lookup, unclaimed Excel Village source (CB/land fallback only when empty), registry remarks/status, Aadhaar + TLFR lookup, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.72/AEO-Agri-Suite-v1.3.72.apk",
-  "size": 955839
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.73/AEO-Agri-Suite-v1.3.73.apk",
+  "size": 956583
 }
