@@ -1,12 +1,11 @@
 {
-  "version": "1.3.66",
+  "version": "1.3.67",
   "notes": [
-    "**Home Page — Cluster Profiles.** The home dashboard now shows five concise cluster abstract cards: **Crop Booking (CB)**, **Rythu Bharosa (RB)**, **Farmer Registry**, **Crops — Season wise** and **Classification**. A **Village** selector filters the whole cluster abstract and the Farmer Registry card for the chosen village. The existing home tabs and all module cards below remain exactly as before, and the village-wise detailed accordion is still available under the cluster cards.",
-    "**Farmer Registry — remarks and status on every entry.** Every Claimed and Unclaimed entry now has a **Remarks** box and a status mark (**Pending**, **⚰ Dead**, **✅ Registry completed**, **📝 Other**) inside its card. Changes save automatically to the app's internal database (and are included in app backup, restore and Google Drive sync), reload when you come back, and appear as chips on the entry.",
-    "**Filters, counts and Excel columns.** The registry summary now shows counts for remarks, dead-marked and registry-completed entries, and the registry filter adds **📝 With remarks** and **⚰ Dead**. Excel exports now include **Mark** and **Remarks** columns; the Farmer Registry home cluster card also summarises remarks, dead and completed counts.",
-    "**Aadhaar lookup on TLFR.** Claimed and Unclaimed entries show the **Aadhaar number from Bima data** (also visible on the collapsed entry line) with **Copy** and **Check Aadhaar on TLFR** buttons. The TLFR button copies the Aadhaar and opens `https://tlfr.agristack.gov.in/farmer-registry-tl/#/checkEnrolmentStatus` in the phone browser through a new safe native `openExternal` bridge.",
-    "**Unchanged:** activation expiry fixes, offline behavior, Farmer Registry mapping/counts and New Passbook logic, crop guide content sync, magazines and all earlier modules."
+    "**Farmer Registry — village-wise abstract is now separate.** The registry has a new **Village-wise abstract** block above the list. It shows **All villages** plus one row for every village with Claimed, Unclaimed, PPB-mapped and New Passbook counts. Tap any village row (or use the Village dropdown) to filter both the abstract and the detailed list together.",
+    "**The top abstract now follows the selected village.** Claimed/Unclaimed totals, mobile checks, mapped/unmapped, New Passbook and remark/dead/completed counts all update to the chosen village. The list, Excel chooser counts and village chip stay in sync.",
+    "**Separate sections, same data.** The overall/scoped summary, the village-wise abstract and the detailed Farmer Registry list are separate blocks, so the village-level picture and the farmer-level list are easy to read without mixing them.",
+    "**Unchanged:** activation expiry fixes, offline behavior, Farmer Registry mapping/counts and New Passbook logic, remarks/status saving, Aadhaar + TLFR lookup, crop guide content sync, magazines and all earlier modules."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.66/AEO-Agri-Suite-v1.3.66.apk",
-  "size": 949235
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.67/AEO-Agri-Suite-v1.3.67.apk",
+  "size": 950191
 }
