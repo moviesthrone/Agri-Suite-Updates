@@ -1,12 +1,12 @@
 {
-  "version": "1.3.80",
+  "version": "1.3.81",
   "notes": [
-    "**Import chooser cleanup and corrected source captions.** The separate Excel Source note box is removed. Captions now match the exact download paths: RB (Total Cluster DBT from Rythu Bharosa site), CB (Season-Wise Crop Booking Data — Yasangi and Vanakalam, village-wise, PPB-wise CB Data Excels from Rythu Bharosa site), Bima (RythuBima farmer data includes Aadhaar — Bima → Reports → Detailed Report), Farmer Registry (Claimed and Unclaimed buckets list — tlfr.agristack.gov.in) and FR Mobile Numbers (Farmer Mobile Numbers List — Rythu Bharosa site → Reports → Farmers Mobile numbers List).",
-    "**Module renamed to Make Lists & Notes.** Home module card, menu and bottom navigation use the new name, with two tabs inside: **Make Lists** and **Make Notes**.",
-    "**Make Lists layout simplified.** Caption now reads \"Make beneficiary lists for schemes — auto-fill selected farmers by PPB.\" Saved Proformas appear first, followed by side-by-side **Upload Proforma** and **Create Proforma** buttons instead of mode tabs. Clicking **Create Proforma** first shows **Select Headers & Proforma** (including extra manual columns), then **Select PPB or Farmer**.",
-    "**Make Notes (grievances / scheme follow-up).** A one-line description suggests quick notes for subsidies, seeds, PM Kisan, crop diversification or farmer grievances. Notes save farmer, category and status (Open / Informed / Closed), list and search saved notes, persist across restarts, and edits to an existing note auto-save after typing (with Save Note / New / Delete controls).",
-    "**Unchanged:** Home Village selector layout and blue stat boxes, Make Lists extra manual columns and Excel export, inline registry Excel export dropdown, Mark as Completed with Done / FR Done / Undo, Total land, unclaimed-first tabs, matching/export semantics, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
+    "**Export attribution footer.** Every PDF and Excel file now carries the light-grey **By TeamMT (MoviesThrone)** footer at the bottom: Village profile and Reports PDF/print pages, Village/Reports/Farmer Registry/Make Lists Excel workbooks and Tour Diary PDF/Excel sheets.",
+    "**Build-time JavaScript obfuscation.** The GitHub workflow installs `javascript-obfuscator` and runs `tools/obfuscate.js` after the update/content URLs are configured and before Gradle builds the release APK, so the APK ships obfuscated JS while the source zip stays readable and testable. Crop content publishing keeps using the original readable `agri-crops.js`.",
+    "**APK signature integrity check.** `MainActivity` verifies the installed APK signing certificate SHA-256 against the official release key (`CN=V Gopichand, OU=TeamMT, O=MoviesThrone, C=IN`) at startup and blocks modified or re-signed copies. No private key is added to the app.",
+    "**LICENSE and copyright notice.** Added the project `LICENSE` file (© 2026 V Gopichand (AEO) · TeamMT (MoviesThrone), all rights reserved) and copyright notices in the tools and README.",
+    "**Unchanged:** Home village selector layout and blue stat boxes, Make Lists & Notes module, inline registry Excel export dropdown, Mark as Completed / Done / FR Done / Undo, Total land, unclaimed-first tabs, matching/export semantics, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.80/AEO-Agri-Suite-v1.3.80.apk",
-  "size": 964731
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.81/AEO-Agri-Suite-v1.3.81.apk",
+  "size": 969147
 }
