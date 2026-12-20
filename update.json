@@ -1,12 +1,11 @@
 {
-  "version": "1.3.81",
+  "version": "1.3.82",
   "notes": [
-    "**Export attribution footer.** Every PDF and Excel file now carries the light-grey **By TeamMT (MoviesThrone)** footer at the bottom: Village profile and Reports PDF/print pages, Village/Reports/Farmer Registry/Make Lists Excel workbooks and Tour Diary PDF/Excel sheets.",
-    "**Build-time JavaScript obfuscation.** The GitHub workflow installs `javascript-obfuscator` and runs `tools/obfuscate.js` after the update/content URLs are configured and before Gradle builds the release APK, so the APK ships obfuscated JS while the source zip stays readable and testable. Crop content publishing keeps using the original readable `agri-crops.js`.",
-    "**APK signature integrity check.** `MainActivity` verifies the installed APK signing certificate SHA-256 against the official release key (`CN=V Gopichand, OU=TeamMT, O=MoviesThrone, C=IN`) at startup and blocks modified or re-signed copies. No private key is added to the app.",
-    "**LICENSE and copyright notice.** Added the project `LICENSE` file (© 2026 V Gopichand (AEO) · TeamMT (MoviesThrone), all rights reserved) and copyright notices in the tools and README.",
+    "**Encrypted APK assets.** `tools/encrypt-assets.js` encrypts every `.js`, `.html`, `.htm`, `.css` and `.json` asset with AES-256-GCM (magic header `AEOS`, versioned, per-file AAD) into `assets/secure/<name>.bin` and removes the readable originals from the build workspace. Unzipping the APK shows only `.bin` blobs and fonts — no readable JavaScript, HTML or CSS.",
+    "**Native in-memory decryption gate.** `MainActivity` derives the AES key from the build secret, the pinned release certificate SHA-256 and the app package name, decrypts assets only in memory through `openAsset()` and serves them to the WebView via `shouldInterceptRequest`. Copied assets fail to decrypt in any other app or re-signed APK.",
+    "**Kept protections.** Build-time obfuscation still runs before encryption, the APK signature check still fails closed at startup, and the light-grey **By TeamMT (MoviesThrone)** attribution stays on every PDF and Excel export.",
     "**Unchanged:** Home village selector layout and blue stat boxes, Make Lists & Notes module, inline registry Excel export dropdown, Mark as Completed / Done / FR Done / Undo, Total land, unclaimed-first tabs, matching/export semantics, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.81/AEO-Agri-Suite-v1.3.81.apk",
-  "size": 969147
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.82/AEO-Agri-Suite-v1.3.82.apk",
+  "size": 970947
 }
