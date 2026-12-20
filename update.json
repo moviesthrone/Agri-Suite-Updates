@@ -13,5 +13,5 @@
     "**Unchanged:** unclaimed Unique ID dedupe, unclaimed Excel Village column as the authoritative village (CB/land fallback only when empty, no FR Excel village lookup), CB SurveyNo-only PPB mapping with Farmer Name + Father fallback, FR Mobile PPB→Farmer ID completion, village spelling alias merge (VADDYARAM/ODDYARAM), activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
   ],
   "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.76/AEO-Agri-Suite-v1.3.76.apk",
-  "size": 959279
+  "size": 959275
 }
