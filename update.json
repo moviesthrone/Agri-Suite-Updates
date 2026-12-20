@@ -1,17 +1,11 @@
 {
-  "version": "1.3.76",
+  "version": "1.3.77",
   "notes": [
-    "**Unclaimed tab first; Claimed second.** The Farmer Registry opens on the **Unclaimed** tab by default, with the **Claimed** tab next to it.",
-    "**Simpler Claimed tab.** Claimed rows are a plain list with **Farmer ID**; remarks and mark controls are removed from claimed rows and claimed Excel export has no Mark/Remarks columns.",
-    "**Unclaimed rows grouped clearly.**",
-    "**Actual Pending** (`Old PPB FR Pending` + `New PPB FR Pending`) is the working list: opening a row immediately shows an **Overview** box with **Aadhaar, PPB, Mobile, RB status, Crop, Status and Bima Address**, and the **Remarks** dropdown + details box sit inside that same Overview area.",
-    "**FR Completed** rows are simple list cards without remarks controls.",
-    "**Nine remark options.** Dead, Sold-out, NRI, Non resident of Village, Mobile Number Not Available Or Wrong Number, Land Less than 3 gunta, Not Interested, Not Applied For Rythubharosa and Others (with free-text details). Remarks remain stored in the existing registry meta store and appear in the Unclaimed export.",
-    "**Old screenshot filter dropdown removed.** The `registry-filter` dropdown (All / Raw Pending / PPB mapped / New Passbook FR Pending / Old FR Pending / FR Completed / PPB not mapped / Ambiguous / New Passbook Farmers / FR Mobile conflict / With remarks / Dead) is removed; village, search and Reset chips remain.",
-    "**Exports carry full farmer details.** Old FR Pending, New Passbook FR Pending, Actual Pending (new export option) and total pipeline/new-passbook Excel sheets include **Aadhaar, PPB, Mobile, RB status, Crop, Status and Bima Address**; FR Completed and Claimed still export only their requested columns.",
-    "**Village-wise abstract on Unclaimed too.** The Unclaimed tab now shows a **Village wise Unclaimed Abstract** with Unclaimed Pending, Actual Pending, Old PPB Pending, New PPB Pending and Completed FR counts per village, alongside the Claimed tab's **Village wise Claimed As Per FR** report.",
-    "**Unchanged:** unclaimed Unique ID dedupe, unclaimed Excel Village column as the authoritative village (CB/land fallback only when empty, no FR Excel village lookup), CB SurveyNo-only PPB mapping with Farmer Name + Father fallback, FR Mobile PPB→Farmer ID completion, village spelling alias merge (VADDYARAM/ODDYARAM), activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
+    "**Inline export options beside the village selector.** Tapping Excel no longer opens a popup chooser. After the village dropdown there is now an export-options dropdown (Actual Pending, Full Registry, PPB Mapped, Old FR Pending, FR Completed, New Passbook FR Pending, Unmapped and New Passbook Farmers) with live row counts, followed by an adjacent Excel download symbol/button that exports the selected option for the current village scope. Counts and the button enable/disable state update with the list.",
+    "**Mark as Completed for pending farmers.** Every Actual Pending farmer Overview now has a **✓ Mark as Completed** action. Completing a row stores a persistent override in the existing registry meta remarks record (keeping any remark/details), moves the farmer into **FR Completed** as a simple list card, removes it from Actual Pending / Old FR Pending / New FR Pending, and updates the Unclaimed summary totals, village-wise Unclaimed Abstract, export dropdown counts, all matching Excel exports and the Farmer Registry card on Home. The completion persists across app restarts and fresh report loads.",
+    "**Total land in Overview and Excel.** Pending farmer Overview now shows **Total land** (acres/guntas from all the farmer's land extents, falling back to RB extent, or the survey extent sum for New Passbook rows with no CB farmer). A **Total land** column is added to every registry Excel download — Claimed Final, Unclaimed, Actual Pending, Old FR Pending, New FR Pending, FR Completed, PPB Mapped, New Passbook Farmers and Unmapped.",
+    "**Unchanged:** unclaimed tab first and Claimed second, claimed simple list without remarks, nine pending remark options, unique ID dedupe, authoritative Excel Village with CB/land fallback, CB SurveyNo-only PPB mapping with name/father fallback, FR Mobile PPB→Farmer ID completion, village alias merge (VADDYARAM/ODDYARAM), activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.76/AEO-Agri-Suite-v1.3.76.apk",
-  "size": 959275
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.77/AEO-Agri-Suite-v1.3.77.apk",
+  "size": 959771
 }
