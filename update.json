@@ -1,13 +1,9 @@
 {
-  "version": "1.3.83",
+  "version": "1.3.84",
   "notes": [
-    "**Tour Diary menu is separate and distinct.** The diary drawer is now titled **📔 Tour Diary Menu** and uses its own teal-to-indigo journal-style header with an amber accent, different from the main app menu; the diary toolbar button is labelled **📔 Diary Menu**. Applied to both the embedded diary and standalone `diary.html`.",
-    "**First-open welcome prompt.** On first app open a modal says **Import files and See the magic** with **Import files** and **Restore** actions; it is remembered so it does not return on later opens. Import opens the normal consent/import flow and Restore opens Backup & Restore with the file picker.",
-    "**Selected Work/Knowledge tab highlight.** The active Home tab now has a bright aesthetic blue gradient, border and glow (stronger in dark theme) with clear white text and icon contrast.",
-    "**Device ID and activation details in main Menu.** The main Menu shows the device ID, activation status chip (Activated / Not activated / Unavailable), app version and activation mode, with **Copy ID** and **Share ID** buttons using the native bridge.",
-    "**Copyright & Credits under every module.** Every view/module (Home, Village, Crops, Crop detail, Reports, Magazines, Backup, Mini CB & RB, Farmer Registry, Profile, Make Lists & Notes, Tour Diary, About) now shows **© 2026 Copyrights and Credits · V. Gopichand (AEO) · TeamMT (MoviesThrone)**. The activation screen credit is updated too.",
-    "**Unchanged:** all 1.3.82 behavior — build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers, Home village selector and blue stat boxes, Make Lists & Notes, inline registry Excel export, Mark as Completed / Done / FR Done / Undo, Total land, unclaimed-first tabs, matching/export semantics, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
+    "**Diary Tools popup replaces the Diary drawer.** Opening the diary menu shows a simple popup with three accordions: **Officer details**, **Village distances**, and **Telangana holidays**. The **Share** option is removed (already available from the calendar preview) and **About** is removed (already in the main Menu).",
+    "**Unchanged:** all 1.3.83 features — first-open **Import files and See the magic** prompt, Device ID & activation details in main Menu, blue selected-tab highlight, **© 2026 Copyrights and Credits** under every module, build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.83/AEO-Agri-Suite-v1.3.83.apk",
-  "size": 3833203
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.84/AEO-Agri-Suite-v1.3.84.apk",
+  "size": 3822543
 }
