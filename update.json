@@ -1,11 +1,13 @@
 {
-  "version": "1.3.77",
+  "version": "1.3.78",
   "notes": [
-    "**Inline export options beside the village selector.** Tapping Excel no longer opens a popup chooser. After the village dropdown there is now an export-options dropdown (Actual Pending, Full Registry, PPB Mapped, Old FR Pending, FR Completed, New Passbook FR Pending, Unmapped and New Passbook Farmers) with live row counts, followed by an adjacent Excel download symbol/button that exports the selected option for the current village scope. Counts and the button enable/disable state update with the list.",
-    "**Mark as Completed for pending farmers.** Every Actual Pending farmer Overview now has a **✓ Mark as Completed** action. Completing a row stores a persistent override in the existing registry meta remarks record (keeping any remark/details), moves the farmer into **FR Completed** as a simple list card, removes it from Actual Pending / Old FR Pending / New FR Pending, and updates the Unclaimed summary totals, village-wise Unclaimed Abstract, export dropdown counts, all matching Excel exports and the Farmer Registry card on Home. The completion persists across app restarts and fresh report loads.",
-    "**Total land in Overview and Excel.** Pending farmer Overview now shows **Total land** (acres/guntas from all the farmer's land extents, falling back to RB extent, or the survey extent sum for New Passbook rows with no CB farmer). A **Total land** column is added to every registry Excel download — Claimed Final, Unclaimed, Actual Pending, Old FR Pending, New FR Pending, FR Completed, PPB Mapped, New Passbook Farmers and Unmapped.",
-    "**Unchanged:** unclaimed tab first and Claimed second, claimed simple list without remarks, nine pending remark options, unique ID dedupe, authoritative Excel Village with CB/land fallback, CB SurveyNo-only PPB mapping with name/father fallback, FR Mobile PPB→Farmer ID completion, village alias merge (VADDYARAM/ODDYARAM), activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
+    "**Farmer Classification dropdown removed from Home.** The cluster profile no longer shows the Farmer Classification selector; the Classification card still lists land holding and caste summaries.",
+    "**No loading flash or layout shrink on village change.** Selecting a Home village keeps the previous Farmer Registry card content visible until fresh data arrives instead of collapsing to a `⏳` symbol and resizing the page.",
+    "**Compact village dropdown beside its label.** The Home Village label and selector sit on one row, with the dropdown slightly shorter than the standard input height.",
+    "**Vanakalam / Yasangi season tabs under the village selector.** The season tabs moved out of the Crop Booking card to sit directly below the Village selector, and still switch the cluster profile season.",
+    "**Safer remarks and reversible completion.** The farmer Overview remarks area now has a **Done ✓** button to confirm the selected remark, and a **FR Done** remark option at the end of the dropdown that completes the farmer like Mark as Completed. Completed cards now show an **↩ Undo** control that removes the completion override (including an FR Done mark) and returns the farmer to Actual Pending.",
+    "**Unchanged:** inline Excel export dropdown beside the village selector with Excel button, nine earlier remark options before FR Done, Total land in Overview/Excel, unclaimed-first tabs, Claimed simple list, registry matching/export semantics, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.77/AEO-Agri-Suite-v1.3.77.apk",
-  "size": 959771
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.78/AEO-Agri-Suite-v1.3.78.apk",
+  "size": 960139
 }
