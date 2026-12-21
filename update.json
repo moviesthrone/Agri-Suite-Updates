@@ -1,14 +1,11 @@
 {
-  "version": "1.3.86",
+  "version": "1.3.87",
   "notes": [
-    "**Instant module switching.** Tapping a module now paints the new screen first and runs the heavy module rendering (crop list, Make Lists & Notes, Reports, Farmer Registry, Mini RB & CB, Agri Magazines, Tour Diary) on the next task, so the screen no longer freezes for 1–2 seconds.",
-    "**Lighter, smoother drawing.** Removed the costly backdrop blur from the sticky top bar, bottom navigation and update modal, lightened card shadows, and added a subtle fade-in on view change that respects reduced-motion settings.",
-    "**Tour Diary faster to open.** The hidden print/A4 sheet is only rebuilt when it is actually opened, and the village suggestion list is cached instead of rebuilt on every change.",
-    "**Magazines faster to open.** The Download-folder scan is deferred until after the screen paints and skips repainting when the file list has not changed.",
-    "**Background data warm-up.** The farmer and land cache is preloaded quietly after startup so module searches and lists appear faster.",
-    "**Shorter main-menu sections.** **Diary Tools**, **Theme**, **Widgets**, **Data** and **App** use slightly tighter padding, option heights and spacing while keeping comfortable touch targets and the fixed header/footer scroll layout.",
-    "**Unchanged:** all 1.3.85 behavior — **App** section with Check for updates, Device and Activation and About; **Diary Tools** in the main Menu with only Officer details, Village distances and Telangana holidays; no separate Tour Diary drawer; fixed Menu header and credits footer; first-open **Import files and See the magic** prompt; build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers, Home village selector and blue stat boxes, Make Lists & Notes, inline registry Excel export, Mark as Completed / Done / FR Done / Undo, Total land, unclaimed-first tabs, matching/export semantics, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
+    "**No more black flash or fade on module change.** Removed the view fade-in animation, so tapping a module paints the new screen on the very next frame. Removed the Home Work/Knowledge panel fade-in too, so switching Home tabs is instant.",
+    "**Farmer Registry opens fast.** Fixed a slow lookup that rescanned every land record for each unclaimed row (several seconds on phones with 10,000+ land records). Land records are now indexed by survey number once per report.",
+    "**Registry report cached.** The built registry report and imported-file list are kept in memory and reused until imports or data change, so reopening Farmer Registry is instant. The summary paints first and the long row list is built right after, instead of delaying the whole screen.",
+    "**Unchanged:** all 1.3.86 behavior — smooth paint-first module switching, lighter drawing without backdrop blur, compact **Diary Tools**, **Theme**, **Widgets**, **Data** and **App** menu sections, fixed Menu header/footer scroll layout, Tour Diary lazy print sheet, Magazines deferred folder scan, background farmer/land cache warm-up, App section with Check for updates, Device and Activation and About, build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers, Home village selector and blue stat boxes, Make Lists & Notes, inline registry Excel export, Mark as Completed / Done / FR Done / Undo, Total land, unclaimed-first tabs, matching/export semantics, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.86/AEO-Agri-Suite-v1.3.86.apk",
-  "size": 3832419
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.87/AEO-Agri-Suite-v1.3.87.apk",
+  "size": 3831935
 }
