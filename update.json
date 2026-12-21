@@ -1,12 +1,11 @@
 {
-  "version": "1.3.84",
+  "version": "1.3.85",
   "notes": [
-    "**Tour Diary drawer removed.** The separate **📔 Diary Menu** button and drawer inside Tour Diary are gone (both embedded diary and standalone `diary.html` no longer expose Share/About there).",
-    "**Diary Tools in the main Menu.** A new **Diary Tools** section in the **☰ Menu** holds exactly three options: **Officer details**, **Village distances** and **Telangana holidays**. Share and About are removed from Diary Tools; tapping **View / edit list** or **Update / Sync from Govt** opens the holiday editor inside Tour Diary.",
-    "**Device ID & Activation under App.** The Device ID card now sits inside the **App** section of the Menu and shows Device ID, activation status chip, app version, activation validity (**Valid till** date, **Lifetime** or **Expired**) and activation mode, with **Copy ID** / **Share ID** buttons.",
-    "**Fixed Menu header and credits.** The Menu header (**AEO Agri Suite**, menu title, version and Close button) and the **© 2026 Copyrights and Credits** footer stay fixed at the top and bottom while the middle options scroll.",
-    "**Unchanged:** all 1.3.83 behavior — first-open **Import files and See the magic** prompt, blue selected Work/Knowledge tab highlight, **© 2026 Copyrights and Credits** footer under every module, build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers, Home village selector and blue stat boxes, Make Lists & Notes, inline registry Excel export, Mark as Completed / Done / FR Done / Undo, Total land, unclaimed-first tabs, matching/export semantics, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
+    "**App section options.** The **App** section of the main Menu now shows three options in order: **Check for updates**, **Device and Activation** and **About**.",
+    "**Device and Activation opens on tap.** It is a collapsible row; tapping it opens the Device ID card with Device ID, activation status chip, activation status, app version and validity (**Valid till** date, **Lifetime** or **Expired**), plus **Copy ID** and **Share ID** buttons.",
+    "**Removed extra lines.** The **Mode** row (**Offline activation bound to this phone**) and the **Share the Device ID to get an activation code.** note are removed from the card.",
+    "**Unchanged:** all 1.3.84 behavior — **Diary Tools** in the main Menu with only Officer details, Village distances and Telangana holidays; no separate Tour Diary drawer; fixed Menu header and credits footer with scrolling middle options; first-open **Import files and See the magic** prompt; build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers, Home village selector and blue stat boxes, Make Lists & Notes, inline registry Excel export, Mark as Completed / Done / FR Done / Undo, Total land, unclaimed-first tabs, matching/export semantics, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.84/AEO-Agri-Suite-v1.3.84.apk",
-  "size": 3832859
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.85/AEO-Agri-Suite-v1.3.85.apk",
+  "size": 3831655
 }
