@@ -1,11 +1,14 @@
 {
-  "version": "1.3.85",
+  "version": "1.3.86",
   "notes": [
-    "**App section options.** The **App** section of the main Menu now shows three options in order: **Check for updates**, **Device and Activation** and **About**.",
-    "**Device and Activation opens on tap.** It is a collapsible row; tapping it opens the Device ID card with Device ID, activation status chip, activation status, app version and validity (**Valid till** date, **Lifetime** or **Expired**), plus **Copy ID** and **Share ID** buttons.",
-    "**Removed extra lines.** The **Mode** row (**Offline activation bound to this phone**) and the **Share the Device ID to get an activation code.** note are removed from the card.",
-    "**Unchanged:** all 1.3.84 behavior — **Diary Tools** in the main Menu with only Officer details, Village distances and Telangana holidays; no separate Tour Diary drawer; fixed Menu header and credits footer with scrolling middle options; first-open **Import files and See the magic** prompt; build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers, Home village selector and blue stat boxes, Make Lists & Notes, inline registry Excel export, Mark as Completed / Done / FR Done / Undo, Total land, unclaimed-first tabs, matching/export semantics, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
+    "**Instant module switching.** Tapping a module now paints the new screen first and runs the heavy module rendering (crop list, Make Lists & Notes, Reports, Farmer Registry, Mini RB & CB, Agri Magazines, Tour Diary) on the next task, so the screen no longer freezes for 1–2 seconds.",
+    "**Lighter, smoother drawing.** Removed the costly backdrop blur from the sticky top bar, bottom navigation and update modal, lightened card shadows, and added a subtle fade-in on view change that respects reduced-motion settings.",
+    "**Tour Diary faster to open.** The hidden print/A4 sheet is only rebuilt when it is actually opened, and the village suggestion list is cached instead of rebuilt on every change.",
+    "**Magazines faster to open.** The Download-folder scan is deferred until after the screen paints and skips repainting when the file list has not changed.",
+    "**Background data warm-up.** The farmer and land cache is preloaded quietly after startup so module searches and lists appear faster.",
+    "**Shorter main-menu sections.** **Diary Tools**, **Theme**, **Widgets**, **Data** and **App** use slightly tighter padding, option heights and spacing while keeping comfortable touch targets and the fixed header/footer scroll layout.",
+    "**Unchanged:** all 1.3.85 behavior — **App** section with Check for updates, Device and Activation and About; **Diary Tools** in the main Menu with only Officer details, Village distances and Telangana holidays; no separate Tour Diary drawer; fixed Menu header and credits footer; first-open **Import files and See the magic** prompt; build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers, Home village selector and blue stat boxes, Make Lists & Notes, inline registry Excel export, Mark as Completed / Done / FR Done / Undo, Total land, unclaimed-first tabs, matching/export semantics, activation expiry, offline behavior, crop content sync, magazines, tour diary and reports."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.85/AEO-Agri-Suite-v1.3.85.apk",
-  "size": 3831655
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.86/AEO-Agri-Suite-v1.3.86.apk",
+  "size": 3832419
 }
