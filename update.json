@@ -1,18 +1,9 @@
 {
-  "version": "1.3.91",
+  "version": "1.3.92",
   "notes": [
-    "**Category-based Reports with Abstract and List views.** Reports now has six category tabs — **Main**, **Rythu Bharosa**, **Rythu Bima**, **Crop Booking (CB)**, **Farmer Registry (FR)** and **Hybrid** — with 33 reports. Every report can be switched between **Abstract** (grouped village/class/crop totals) and **List** (farmer/survey/FR rows), and the choice is remembered.",
-    "**Main reports.** **Village Summary — All Schemes** gives a village-wise abstract covering RB, Bima, FR and CB, and **Survey Register** gives village/crop-filtered survey rows.",
-    "**Rythu Bharosa reports.** RB Summary (village-wise), Credited, Not Credited, Non-arable Extent, Bank Details Not Available, Total Extent & Non-arable, Payable Extent, Nil Payable Extent farmers, Land Holding Classification and Caste-wise Classification.",
-    "**Rythu Bima reports.** Village-wise Summary, Total Enrolled, Not Enrolled, Ineligible farmers and Claim Settled farmers.",
-    "**CB reports.** Total Cultivable Area, Irrigated Area, Un-irrigated / Rainfed Area, No Crop Area & Farmers, Crop-wise Farmers & Abstract, Survey-number-wise and Paddy Variety-wise Farmers Abstract.",
-    "**Farmer Registry reports.** Total Claimed, Total Pending, Old PPB Pending, New PPB Pending and Remarks — built from the imported FR report plus saved remarks.",
-    "**Hybrid reports.** RB farmers without CB land, RB farmers not in Bima, Bima-enrolled but RB-not-credited farmers, and FR-pending + RB-not-credited farmers.",
-    "**Removed old presets.** DBT phase summary, Treasury summary and Mandal summary are gone; the custom report builder and cross-tab builder remain removed.",
-    "**Collapsible Cluster Profile.** Home **Cluster Profile** is now a collapsible section (collapsed by default) with the village selector and Refresh button inside; the **Work / Knowledge** tabs stay visible below it. The open state is remembered while the app is open.",
-    "**Bottom bar label.** The bottom navigation entry **CB & RB** is renamed **All Search** (Telugu: **అన్నీ వెతకండి**); the Home menu tile and module title still say **CB & RB** / **Mini CB & RB**.",
-    "**Preserved from 1.3.89.** Six bottom-bar items (Home, All Search, FR, Crops, Tour Diary, Lists & Notes) with Reports accessible from Home/Menu; **Lists & Notes**, **FR**, **Make Lists and Notes** and **Farmer Registry** labels; the 15-column Farmer Registry Excel proforma; no blocking loading overlay, inline busy states, skeletons, top progress bar, dark/light theme safety, build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers, Tour Diary, Magazines, Make Lists & Notes, activation expiry and offline behaviour."
+    "**APK size back to ~3.7 MB.** Removed the cancelled 1.3.90 photo-pilot leftovers that were still in the source repo and getting packaged into 1.3.91 (7.7 MB): the 120 `app/src/main/assets/diag/*.webp` diagnostic photos (~3.9 MB), `agri-diag-photos.js` and stale `assets/secure/` files. The build workflow now deletes them automatically before building.",
+    "**Unchanged from 1.3.91:** category-based Reports (6 categories, 33 reports, Abstract/List views), collapsible Cluster Profile, bottom-bar **All Search** label, FR and Hybrid reports, 15-column Registry Excel proforma, build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers and all earlier behaviour."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.91/AEO-Agri-Suite-v1.3.91.apk",
-  "size": 8029284
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.92/AEO-Agri-Suite-v1.3.92.apk",
+  "size": 8028144
 }
