@@ -1,9 +1,12 @@
 {
-  "version": "1.3.93",
+  "version": "1.3.94",
   "notes": [
-    "**APK size really back to ~3.7 MB.** `tools/obfuscate.js` and `tools/encrypt-assets.js` now delete the cancelled 1.3.90 photo-pilot leftovers (`app/src/main/assets/diag/*.webp`, `agri-diag-photos.js`, stale `assets/secure/*`) during every build, so the 120 diagnostic photos (~3.9 MB) and encrypted `agri-diag-photos.js` can no longer be packaged into the APK even if the repository still contains them or the old workflow file is used.",
-    "**Unchanged from 1.3.91/1.3.92:** category-based Reports (6 categories, 33 reports, Abstract/List views), collapsible Cluster Profile, bottom-bar **All Search** label, FR and Hybrid reports, 15-column Registry Excel proforma, build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers and all earlier behaviour."
+    "**FR import opens the FR module.** Choosing Farmer Registry (FR) in Import no longer opens the file picker directly. It closes the chooser and opens Farmer Registry, where the **Claimed** and **Unclaimed** Excel upload buttons are available for the two FR file types; FR Mobile keeps its direct picker.",
+    "**Father name in Reports.** Every report List view and its Excel/PDF export now includes a **Father name** column directly after the farmer name (Village Summary, Survey Register, RB, Bima, CB, FR and Hybrid lists).",
+    "**Cluster total in every Abstract.** Every Abstract report now ends with a **Cluster total** row that sums all numeric columns (farmers, extents, amounts, pending counts and so on). It appears at the bottom of the on-screen table and in the Excel Data sheet and PDF/print output; List views do not get an extra total row.",
+    "**Persistent Search history and logs.** Opening a farmer from search stores that farmer's details (name, father, village, PPB, mobile, Aadhaar, time) in **Search history** on the **All Search** screen, where a tap reopens the profile. **Search logs** record every search query (mode, village, result count) and opened profile with timestamps; entries can be removed or cleared, persist on the phone, and are included in App Data backup and restore.",
+    "**Unchanged from 1.3.93:** ~3.7 MB build cleanup (cancelled 1.3.90 diag photos/secure leftovers removed at build time), category-based Reports (6 categories, 33 reports, Abstract/List), collapsible Cluster Profile, bottom-bar **All Search** label, FR and Hybrid reports, 15-column Registry Excel proforma, build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers and all earlier behaviour."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.93/AEO-Agri-Suite-v1.3.93.apk",
-  "size": 3862915
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.94/AEO-Agri-Suite-v1.3.94.apk",
+  "size": 3881679
 }
