@@ -1,11 +1,10 @@
 {
-  "version": "1.3.96",
+  "version": "1.3.97",
   "notes": [
-    "**New app logo.** The launcher icon now shows the **calendar + report sheet + green check mark + paddy leaves + field rows** artwork on the matching deep green `#026A2B` background. All icon densities (mdpi to xxxhdpi) are included, and the artwork sits inside the adaptive-icon safe zone so circle, squircle and rounded-square launchers do not clip it.",
-    "**Android 13+ monochrome themed icon.** A single-colour silhouette of the same logo is included for themed icons: report paper with the check mark and report lines, calendar badge, paddy leaves and field rows.",
-    "**In-app logo.** The new logo now appears in the app header, the ☰ menu drawer and the activation screen.",
-    "**Unchanged from 1.3.95:** Farmer ID mapping into All Search (Claimed Bucket + FR Mobile Numbers, searchable by Farmer ID), FR import opening Farmer Registry with Claimed/Unclaimed upload options, Father name in every Report List and Excel/PDF export, Cluster total row in every Abstract, single persistent Search history of the last 10 searched farmers, 6 report categories / 33 reports with Abstract and List views, collapsible Cluster Profile, bottom-bar **All Search** label, FR and Hybrid reports, 15-column Registry Excel proforma, build-time cleanup/obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers and all earlier behaviour."
+    "**New launcher icon kept.** The app icon still uses the new calendar + report sheet + green check mark + paddy leaves + field rows artwork on the deep green `#026A2B` background, with adaptive and Android 13+ monochrome versions at every icon density.",
+    "**In-app logo removed.** The logo image is no longer placed in the app header, the ☰ menu drawer or the activation screen, so the topbar returns to its original compact two-line layout.",
+    "**Unchanged from 1.3.96/1.3.95:** Farmer ID mapping into All Search, FR import opening Farmer Registry with Claimed/Unclaimed upload options, Father name in every Report List and Excel/PDF export, Cluster total row in every Abstract, single persistent Search history of the last 10 searched farmers, 6 report categories / 33 reports with Abstract and List views, collapsible Cluster Profile, bottom-bar **All Search** label, FR and Hybrid reports, 15-column Registry Excel proforma, build-time cleanup/obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers and all earlier behaviour."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.96/AEO-Agri-Suite-v1.3.96.apk",
-  "size": 4100358
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.97/AEO-Agri-Suite-v1.3.97.apk",
+  "size": 4100030
 }
