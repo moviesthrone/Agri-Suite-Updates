@@ -1,13 +1,18 @@
 {
-  "version": "1.3.89",
+  "version": "1.3.91",
   "notes": [
-    "**No blocking loading screen.** Loading stays inside the page: no dimmed backdrop and no popup in front of the app.",
-    "**Inline button busy state.** Backup export/restore, Drive manual sync, Make Lists Excel generation, import run/parsing, crop guide sync and magazine sync/download buttons show a small spinner, `aria-busy` and disabled state while their work is running, then restore the label/state automatically on success or failure.",
-    "**Skeleton placeholders for heavy sections.** Farmer Registry initial load shows skeleton metric/card placeholders, Reports initial load shows a skeleton summary and table, and import parsing shows a spinner with skeleton rows. Previous content is kept when a village filter or report is refreshed.",
-    "**Thin top progress bar.** A 3 px progress bar sits under the fixed header for slow async work (backup, restore, Drive sync, Excel generation, import, crop/magazine sync and registry/report loads). It appears only after about 170 ms so quick operations do not flash.",
-    "**Theme-safe and motion-safe.** Skeleton, spinner and top-bar colours use CSS variables for light and dark themes, and reduced-motion users get a static indicator instead of animation.",
-    "**Unchanged:** all 1.3.88 behaviour — light-theme black band fix and full-viewport theme background, instant module/Home tab switching, fast cached Farmer Registry with summary-first rendering, compact fixed-header/footer Menu, Tour Diary, Magazines, App section with Check for updates / Device and Activation / About, build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers, Home village selector and blue stat boxes, Make Lists & Notes, inline registry Excel export, Mark as Completed / Done / FR Done / Undo, Total land, unclaimed-first tabs, activation expiry and offline behaviour."
+    "**Category-based Reports with Abstract and List views.** Reports now has six category tabs — **Main**, **Rythu Bharosa**, **Rythu Bima**, **Crop Booking (CB)**, **Farmer Registry (FR)** and **Hybrid** — with 33 reports. Every report can be switched between **Abstract** (grouped village/class/crop totals) and **List** (farmer/survey/FR rows), and the choice is remembered.",
+    "**Main reports.** **Village Summary — All Schemes** gives a village-wise abstract covering RB, Bima, FR and CB, and **Survey Register** gives village/crop-filtered survey rows.",
+    "**Rythu Bharosa reports.** RB Summary (village-wise), Credited, Not Credited, Non-arable Extent, Bank Details Not Available, Total Extent & Non-arable, Payable Extent, Nil Payable Extent farmers, Land Holding Classification and Caste-wise Classification.",
+    "**Rythu Bima reports.** Village-wise Summary, Total Enrolled, Not Enrolled, Ineligible farmers and Claim Settled farmers.",
+    "**CB reports.** Total Cultivable Area, Irrigated Area, Un-irrigated / Rainfed Area, No Crop Area & Farmers, Crop-wise Farmers & Abstract, Survey-number-wise and Paddy Variety-wise Farmers Abstract.",
+    "**Farmer Registry reports.** Total Claimed, Total Pending, Old PPB Pending, New PPB Pending and Remarks — built from the imported FR report plus saved remarks.",
+    "**Hybrid reports.** RB farmers without CB land, RB farmers not in Bima, Bima-enrolled but RB-not-credited farmers, and FR-pending + RB-not-credited farmers.",
+    "**Removed old presets.** DBT phase summary, Treasury summary and Mandal summary are gone; the custom report builder and cross-tab builder remain removed.",
+    "**Collapsible Cluster Profile.** Home **Cluster Profile** is now a collapsible section (collapsed by default) with the village selector and Refresh button inside; the **Work / Knowledge** tabs stay visible below it. The open state is remembered while the app is open.",
+    "**Bottom bar label.** The bottom navigation entry **CB & RB** is renamed **All Search** (Telugu: **అన్నీ వెతకండి**); the Home menu tile and module title still say **CB & RB** / **Mini CB & RB**.",
+    "**Preserved from 1.3.89.** Six bottom-bar items (Home, All Search, FR, Crops, Tour Diary, Lists & Notes) with Reports accessible from Home/Menu; **Lists & Notes**, **FR**, **Make Lists and Notes** and **Farmer Registry** labels; the 15-column Farmer Registry Excel proforma; no blocking loading overlay, inline busy states, skeletons, top progress bar, dark/light theme safety, build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers, Tour Diary, Magazines, Make Lists & Notes, activation expiry and offline behaviour."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.89/AEO-Agri-Suite-v1.3.89.apk",
-  "size": 3847839
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.91/AEO-Agri-Suite-v1.3.91.apk",
+  "size": 8029284
 }
