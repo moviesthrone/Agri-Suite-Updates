@@ -1,10 +1,11 @@
 {
-  "version": "1.3.95",
+  "version": "1.3.96",
   "notes": [
-    "**Farmer ID mapped into All Search.** Farmer IDs are read from **Claimed Bucket** rows and the **FR Mobile Numbers** Excel, matched to existing farmers by Farmer ID / PPB / survey number / name + father, merged into one unique list per farmer, and shown in the **All Search** profile **Overview**, header and Farmer ID key box without editing the stored farmer record. When a farmer has more than one Farmer ID in the lists, duplicates are removed and all unique IDs are shown together. Searching in All Search by the mapped Farmer ID also finds the farmer.",
-    "**Import order independent.** Claimed Bucket and FR Mobile files can be imported in any order; the derived Farmer ID map is built from the stored farmers plus the saved raw import rows, and refreshes automatically whenever imports change.",
-    "**Unchanged from 1.3.94:** FR import opens the Farmer Registry module with Claimed and Unclaimed upload options; Father name in every Report List and Excel/PDF export; Cluster total row in every Abstract; single persistent Search history of the last 10 searched farmers (Backup & Restore and Drive included); category-based Reports (6 categories, 33 reports, Abstract/List), collapsible Cluster Profile, bottom-bar **All Search** label, FR and Hybrid reports, 15-column Registry Excel proforma, build-time cleanup/obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers and all earlier behaviour."
+    "**New app logo.** The launcher icon now shows the **calendar + report sheet + green check mark + paddy leaves + field rows** artwork on the matching deep green `#026A2B` background. All icon densities (mdpi to xxxhdpi) are included, and the artwork sits inside the adaptive-icon safe zone so circle, squircle and rounded-square launchers do not clip it.",
+    "**Android 13+ monochrome themed icon.** A single-colour silhouette of the same logo is included for themed icons: report paper with the check mark and report lines, calendar badge, paddy leaves and field rows.",
+    "**In-app logo.** The new logo now appears in the app header, the ☰ menu drawer and the activation screen.",
+    "**Unchanged from 1.3.95:** Farmer ID mapping into All Search (Claimed Bucket + FR Mobile Numbers, searchable by Farmer ID), FR import opening Farmer Registry with Claimed/Unclaimed upload options, Father name in every Report List and Excel/PDF export, Cluster total row in every Abstract, single persistent Search history of the last 10 searched farmers, 6 report categories / 33 reports with Abstract and List views, collapsible Cluster Profile, bottom-bar **All Search** label, FR and Hybrid reports, 15-column Registry Excel proforma, build-time cleanup/obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers and all earlier behaviour."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.95/AEO-Agri-Suite-v1.3.95.apk",
-  "size": 3884111
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.96/AEO-Agri-Suite-v1.3.96.apk",
+  "size": 4100358
 }
