@@ -1,9 +1,9 @@
 {
-  "version": "1.3.92",
+  "version": "1.3.93",
   "notes": [
-    "**APK size back to ~3.7 MB.** Removed the cancelled 1.3.90 photo-pilot leftovers that were still in the source repo and getting packaged into 1.3.91 (7.7 MB): the 120 `app/src/main/assets/diag/*.webp` diagnostic photos (~3.9 MB), `agri-diag-photos.js` and stale `assets/secure/` files. The build workflow now deletes them automatically before building.",
-    "**Unchanged from 1.3.91:** category-based Reports (6 categories, 33 reports, Abstract/List views), collapsible Cluster Profile, bottom-bar **All Search** label, FR and Hybrid reports, 15-column Registry Excel proforma, build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers and all earlier behaviour."
+    "**APK size really back to ~3.7 MB.** `tools/obfuscate.js` and `tools/encrypt-assets.js` now delete the cancelled 1.3.90 photo-pilot leftovers (`app/src/main/assets/diag/*.webp`, `agri-diag-photos.js`, stale `assets/secure/*`) during every build, so the 120 diagnostic photos (~3.9 MB) and encrypted `agri-diag-photos.js` can no longer be packaged into the APK even if the repository still contains them or the old workflow file is used.",
+    "**Unchanged from 1.3.91/1.3.92:** category-based Reports (6 categories, 33 reports, Abstract/List views), collapsible Cluster Profile, bottom-bar **All Search** label, FR and Hybrid reports, 15-column Registry Excel proforma, build-time obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers and all earlier behaviour."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.92/AEO-Agri-Suite-v1.3.92.apk",
-  "size": 8028144
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.93/AEO-Agri-Suite-v1.3.93.apk",
+  "size": 3862915
 }
