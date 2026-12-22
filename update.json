@@ -1,10 +1,10 @@
 {
-  "version": "1.3.97",
+  "version": "1.3.98",
   "notes": [
-    "**New launcher icon kept.** The app icon still uses the new calendar + report sheet + green check mark + paddy leaves + field rows artwork on the deep green `#026A2B` background, with adaptive and Android 13+ monochrome versions at every icon density.",
-    "**In-app logo removed.** The logo image is no longer placed in the app header, the ☰ menu drawer or the activation screen, so the topbar returns to its original compact two-line layout.",
-    "**Unchanged from 1.3.96/1.3.95:** Farmer ID mapping into All Search, FR import opening Farmer Registry with Claimed/Unclaimed upload options, Father name in every Report List and Excel/PDF export, Cluster total row in every Abstract, single persistent Search history of the last 10 searched farmers, 6 report categories / 33 reports with Abstract and List views, collapsible Cluster Profile, bottom-bar **All Search** label, FR and Hybrid reports, 15-column Registry Excel proforma, build-time cleanup/obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers and all earlier behaviour."
+    "**Land Holding reports separately by class.** In **Reports → Rythu Bharosa → Land Holding Classification**, a new **Land class** filter lets you choose **Marginal (≤ 2.5 ac)**, **Small (2.5–5 ac)**, **Semi-medium (5–10 ac)**, **Medium (10–25 ac)**, **Large (> 25 ac)** or **Not available** separately. The selected class is shown on its own in both **Abstract** and **List** views, the report title and summary name the class, and **Excel / PDF** downloads get a class-specific file name (for example `Agri-Report-rb-holding-List-All-Marginal-20261222.xlsx`). The report catalog still has 33 reports.",
+    "**Tour Diary preview loading.** Opening **Diary Preview** or the **A4 page preview** now shows an immediate loading state — the same thin top progress bar used during sync plus an inline spinner — while the preview table or A4 page is being prepared, instead of appearing frozen for a moment.",
+    "**Unchanged:** new launcher icon (in-app logo removed), Farmer ID mapping into All Search, FR import opening Farmer Registry, Father name in every Report List and Excel/PDF export, Cluster total row in every Abstract, single persistent Search history of the last 10 searched farmers, 6 report categories / 33 reports with Abstract and List views, collapsible Cluster Profile, bottom-bar **All Search** label, FR and Hybrid reports, 15-column Registry Excel proforma, build-time cleanup/obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers and all earlier behaviour."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.97/AEO-Agri-Suite-v1.3.97.apk",
-  "size": 4100030
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.98/AEO-Agri-Suite-v1.3.98.apk",
+  "size": 4104602
 }
