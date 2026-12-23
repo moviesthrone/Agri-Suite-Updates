@@ -1,14 +1,12 @@
 {
-  "version": "1.3.105",
+  "version": "1.3.106",
   "notes": [
-    "**No built-in village names.** The preloaded Vaddyaram/Odyaram and Lingampet/Lingampeta pairs are removed. Every spelling stays separate until the app learns it from your imported files or you confirm a merge.",
-    "**Auto-learning runs only on imported data.** Within the same mandal and district, a unique high-confidence match (93%+ similarity and clearly ahead of the next candidate) is merged automatically. For example Lingampet/Lingampeta is learned automatically when both appear in the same mandal.",
-    "**Irregular pairs are review suggestions.** The suggestion threshold is now 74%, so an irregular pair such as Vaddyaram/Odyaram (~75% similarity) appears in **Suggested matches** for the officer to confirm, and is never auto-merged or preloaded.",
-    "**Different villages stay separate.** Unrelated names are not suggested; **Different villages** dismisses a suggestion and remembers it; **Different villages** and **Undo** also stop auto-learn from re-merging a pair you rejected.",
-    "**Manual merge stays available.** Any two village names seen in your imported files can still be combined with **Merge manually**, and **↩ Undo** removes a saved merge.",
-    "**Existing saved merges remain.** Merges already stored on the phone by *Your merge* or *Auto* from 1.3.104 stay in place and can be removed with Undo; imported source files are never modified.",
-    "**Unchanged:** all 1.3.104 features — Village name mapping card with source counts, scoped aliases, immediate dashboard/Registry/Search/report refresh, refreshed Crop Calendar UI, separate Knowledge modules, encrypted APK assets and fail-closed signature check."
+    "**Loading while deleting imported Excels.** Deleting a file from the Import history now shows a spinner on the delete button, changes its text to **Deleting…**, disables it against double taps and shows the top progress bar until the remaining imports are rebuilt.",
+    "**Delete all also shows loading.** The **Delete all** button in Import → Manage shows the same spinner with **Deleting all…** and keeps the progress bar visible until the data is cleared.",
+    "**Safe failure.** If a delete fails, the button returns to normal and the error toast is shown; nothing stays stuck.",
+    "**Telugu and English** labels are included for the new button states.",
+    "**Unchanged:** all 1.3.105 features — Village name mapping with no built-in names, auto-learn/review/undo, refreshed Crop Calendar UI, separate Knowledge modules, encrypted APK assets and fail-closed signature check."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.105/AEO-Agri-Suite-v1.3.105.apk",
-  "size": 4200694
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.106/AEO-Agri-Suite-v1.3.106.apk",
+  "size": 4203362
 }
