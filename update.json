@@ -1,13 +1,14 @@
 {
-  "version": "1.3.103",
+  "version": "1.3.105",
   "notes": [
-    "**Crop Calendar form redesigned.** A dedicated header card (\"Calendar details\") sits above the fields, the crop field spans the full width, the date and acres fields sit side by side (or stack on small screens), and the primary Show calendar button and help line are spaced cleanly.",
-    "**Quick-pick crop chips.** All 10 major crops appear as scrollable icon chips above the form. The active crop is highlighted; tapping a chip updates the crop select and, if a calendar is already open, regenerates it instantly without scrolling away. Changing the crop select highlights its chip too.",
-    "**Calendar result summary.** The generated calendar now starts with a crop header card showing the crop icon, total duration and a separate **Harvest** date badge, followed by three summary tiles for sowing/planting date, area and number of stages.",
-    "**Fertilizer and task sections tidied.** Total fertilizer has a labelled header with the area basis; the date-wise task section has its own heading with a stage-count chip, each task shows its date card, title, D-stage chip, description and per-product fertilizer chips in a compact layout.",
-    "**Telugu and English** labels are included for every new caption, and the calendar state (crop, date, acres) is kept between visits.",
-    "**Unchanged:** all 1.3.102 features — Special Practices and Crop Calendar as separate Knowledge modules, 1.3.101 / 1.3.100 reports and registry updates, encrypted APK assets and fail-closed signature check."
+    "**No built-in village names.** The preloaded Vaddyaram/Odyaram and Lingampet/Lingampeta pairs are removed. Every spelling stays separate until the app learns it from your imported files or you confirm a merge.",
+    "**Auto-learning runs only on imported data.** Within the same mandal and district, a unique high-confidence match (93%+ similarity and clearly ahead of the next candidate) is merged automatically. For example Lingampet/Lingampeta is learned automatically when both appear in the same mandal.",
+    "**Irregular pairs are review suggestions.** The suggestion threshold is now 74%, so an irregular pair such as Vaddyaram/Odyaram (~75% similarity) appears in **Suggested matches** for the officer to confirm, and is never auto-merged or preloaded.",
+    "**Different villages stay separate.** Unrelated names are not suggested; **Different villages** dismisses a suggestion and remembers it; **Different villages** and **Undo** also stop auto-learn from re-merging a pair you rejected.",
+    "**Manual merge stays available.** Any two village names seen in your imported files can still be combined with **Merge manually**, and **↩ Undo** removes a saved merge.",
+    "**Existing saved merges remain.** Merges already stored on the phone by *Your merge* or *Auto* from 1.3.104 stay in place and can be removed with Undo; imported source files are never modified.",
+    "**Unchanged:** all 1.3.104 features — Village name mapping card with source counts, scoped aliases, immediate dashboard/Registry/Search/report refresh, refreshed Crop Calendar UI, separate Knowledge modules, encrypted APK assets and fail-closed signature check."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.103/AEO-Agri-Suite-v1.3.103.apk",
-  "size": 4144726
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.105/AEO-Agri-Suite-v1.3.105.apk",
+  "size": 4200694
 }
