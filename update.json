@@ -1,14 +1,13 @@
 {
-  "version": "1.3.101",
+  "version": "1.3.103",
   "notes": [
-    "**Version bump for a clean update.** Keeps every 1.3.100 feature and fix under a higher versionCode (119) so the APK installs over 1.3.100.",
-    "**Telangana State Reports in Agri Magazines** — Weekly Reports table (all 366 reports) with native POST + cookie PDF download into `AEO_Agri_Suite/Magazines/State-Reports`.",
-    "**Magazine filter chips redesigned** — wrapping chips with per-source counts, highlighted selected chip and a Showing bar with Show all.",
-    "**Cluster Profile loading placeholder** — spinner + skeleton lines and thin top progress bar while the Home dashboard and Farmer Registry summaries load.",
-    "**Rythunestham monthly PDF downloads fixed** — native DownloadManager sends the Rythunestham Referer required by the FlipBooklet CDN, so Indian Farming / Indian Horticulture / Rythunestham issues download to `AEO_Agri_Suite/Magazines/Rythunestham`.",
-    "**Make Lists \"New\" button moved** — now beside Saved Proformas in the card header, not below the Generate Excel box.",
-    "**Unchanged:** launcher icon (in-app logo removed), land-holding class reports, Tour Diary / A4 preview loading indicators, Farmer ID mapping into All Search, FR import opening Farmer Registry, Father name in every Report List and Excel/PDF export, Cluster total row in every Abstract, single persistent Search history of the last 10 searched farmers, 6 report categories / 33 reports with Abstract and List views, collapsible Cluster Profile, bottom-bar **All Search** label, FR and Hybrid reports, 15-column Registry Excel proforma, build-time cleanup/obfuscation, encrypted APK assets, fail-closed signature check, light-grey **By TeamMT (MoviesThrone)** export footers and all earlier behaviour."
+    "**Crop Calendar form redesigned.** A dedicated header card (\"Calendar details\") sits above the fields, the crop field spans the full width, the date and acres fields sit side by side (or stack on small screens), and the primary Show calendar button and help line are spaced cleanly.",
+    "**Quick-pick crop chips.** All 10 major crops appear as scrollable icon chips above the form. The active crop is highlighted; tapping a chip updates the crop select and, if a calendar is already open, regenerates it instantly without scrolling away. Changing the crop select highlights its chip too.",
+    "**Calendar result summary.** The generated calendar now starts with a crop header card showing the crop icon, total duration and a separate **Harvest** date badge, followed by three summary tiles for sowing/planting date, area and number of stages.",
+    "**Fertilizer and task sections tidied.** Total fertilizer has a labelled header with the area basis; the date-wise task section has its own heading with a stage-count chip, each task shows its date card, title, D-stage chip, description and per-product fertilizer chips in a compact layout.",
+    "**Telugu and English** labels are included for every new caption, and the calendar state (crop, date, acres) is kept between visits.",
+    "**Unchanged:** all 1.3.102 features — Special Practices and Crop Calendar as separate Knowledge modules, 1.3.101 / 1.3.100 reports and registry updates, encrypted APK assets and fail-closed signature check."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.101/AEO-Agri-Suite-v1.3.101.apk",
-  "size": 4129678
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.103/AEO-Agri-Suite-v1.3.103.apk",
+  "size": 4144726
 }
