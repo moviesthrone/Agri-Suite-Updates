@@ -1,13 +1,12 @@
 {
-  "version": "1.3.107",
+  "version": "1.3.108",
   "notes": [
-    "**Two clear village lists.** The Village name mapping card inside **Mini RB & CB** now shows **RB, CB, Bima Excel villages** in one list and **Farmer Registry Excel villages** in a second list. Every row keeps the village name exactly as written in the imported Excel, with its mandal/district and source counts (RB, CB, Bima, FR, FR Mobile).",
-    "**Match suggestions between the two lists.** Pairs with similar spelling from the two lists appear with both names, source tags, match percentage and two buttons: **Same village — Merge** and **Different villages**. Same-name villages are shown as already matched automatically.",
-    "**Manual match is always visible.** The **Match manually** section is expanded by default with two source-wise dropdowns — one from the RB/CB/Bima list and one from the Farmer Registry list — and a clear **These two are the same village — Merge** button. Villages from different mandals/districts are refused with a clear message.",
-    "**Clear result list.** **Merged villages** shows the kept name, the merged spelling, source counts and an **↩ Undo** button. Undo and Different villages are remembered, so a rejected pair is not suggested or auto-merged again.",
-    "**Applied everywhere immediately.** Every merge refreshes the dashboard, Registry, All Search, Home and report filters/exports at once. No built-in village names are preloaded; original Excel files are never changed and aliases stay on the phone.",
-    "**Unchanged:** all 1.3.106 features — loading indicator while deleting imported Excels, Crop Calendar UI, separate Special Practices and Crop Calendar modules, 33 reports, encrypted APK assets and fail-closed signature check."
+    "**No more false \"different mandals / districts\" error for Farmer Registry villages.** Farmer Registry Excel files often have no mandal/district at all. Missing mandal/district is now treated as **unknown place**, not a different place, so `Sangem` can be matched with `SANGAM (HANMAJIPALLE) · GANNERUVARAM · KARIMNAGAR` from the RB/CB/Bima list.",
+    "**Match suggestions now include unscoped Farmer Registry villages.** A similar spelling in the Farmer Registry list can be suggested against a scoped RB/CB/Bima village; the suggestion card shows the known mandal/district and the Farmer Registry source counts.",
+    "**Merged alias follows Farmer Registry records without mandal/district.** When that unique village spelling is merged in one known mandal/district, Farmer Registry rows without mandal/district use the merged village in the dashboard, Registry, All Search, Home and reports. If the same spelling is mapped to different villages in two places, it is left alone until the officer chooses.",
+    "**Real conflicts are still blocked.** Two villages with two different known mandals or two different known districts still cannot be merged and show the same clear message.",
+    "**Unchanged:** two clear village lists, auto match for same spelling, manual match, **↩ Undo**, Remembered **Different villages**, all 1.3.107 and 1.3.106 features, 33 reports, encrypted APK assets and fail-closed signature check."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.107/AEO-Agri-Suite-v1.3.107.apk",
-  "size": 4221802
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.108/AEO-Agri-Suite-v1.3.108.apk",
+  "size": 4225054
 }
