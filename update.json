@@ -1,12 +1,12 @@
 {
-  "version": "1.3.108",
+  "version": "1.3.109",
   "notes": [
-    "**No more false \"different mandals / districts\" error for Farmer Registry villages.** Farmer Registry Excel files often have no mandal/district at all. Missing mandal/district is now treated as **unknown place**, not a different place, so `Sangem` can be matched with `SANGAM (HANMAJIPALLE) · GANNERUVARAM · KARIMNAGAR` from the RB/CB/Bima list.",
-    "**Match suggestions now include unscoped Farmer Registry villages.** A similar spelling in the Farmer Registry list can be suggested against a scoped RB/CB/Bima village; the suggestion card shows the known mandal/district and the Farmer Registry source counts.",
-    "**Merged alias follows Farmer Registry records without mandal/district.** When that unique village spelling is merged in one known mandal/district, Farmer Registry rows without mandal/district use the merged village in the dashboard, Registry, All Search, Home and reports. If the same spelling is mapped to different villages in two places, it is left alone until the officer chooses.",
-    "**Real conflicts are still blocked.** Two villages with two different known mandals or two different known districts still cannot be merged and show the same clear message.",
-    "**Unchanged:** two clear village lists, auto match for same spelling, manual match, **↩ Undo**, Remembered **Different villages**, all 1.3.107 and 1.3.106 features, 33 reports, encrypted APK assets and fail-closed signature check."
+    "**Menu Import row:** **📥 Import** and **🏘️ Village mapping** now sit side-by-side in the **Import** section of the Menu. Tapping **Village mapping** opens Mini RB & CB and jumps straight to the village mapping card.",
+    "**Two village lists side-by-side on phones:** the **RB, CB, Bima Excel villages** list and the **Farmer Registry Excel villages** list are now shown in two columns side-by-side on every screen size, including phone portrait. Each list has its own compact header and its own vertical scroll, so names stay visible (wrapped clearly) while both sources can be compared row by row.",
+    "**Manual match stays side-by-side:** the two village dropdowns (RB/CB/Bima on the left, Farmer Registry on the right) sit side-by-side with the merge button below them.",
+    "**Compact phone styling:** smaller padded rows, wrapped source counts, readable match badges and a compact guide strip keep both columns inside the phone width without horizontal scrolling.",
+    "**Unchanged:** both village lists are raw Excel spellings with source counts, same-name auto match, match suggestions, **Same village — Merge**, **Different villages**, manual match, **↩ Undo**, scoped alias safety, unscoped Farmer Registry support from 1.3.108, all earlier features, 33 reports, encrypted APK assets and fail-closed signature check."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.108/AEO-Agri-Suite-v1.3.108.apk",
-  "size": 4225054
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.109/AEO-Agri-Suite-v1.3.109.apk",
+  "size": 4224646
 }
