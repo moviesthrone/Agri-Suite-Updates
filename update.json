@@ -1,11 +1,13 @@
 {
-  "version": "1.3.110",
+  "version": "1.3.111",
   "notes": [
-    "**Updated app caption:** the header subtitle now reads **Offline Smart Agri Assistant** in Telugu and English modes (earlier: Offline AEO Companion).",
-    "**Updated developer credit:** the top header credit now reads **By TeamMT (MoviesThrone)** (earlier: Developed By TeamMT (MoviesThrone)); PDF and Excel export footers keep their **By TeamMT (MoviesThrone)** attribution.",
-    "**Custom bottom navigation included:** keeps the floating pill bottom-nav dock and extra footer spacing, together with the 1.3.109 two-column village mapping layout and compact phone styling.",
-    "**Unchanged:** Village mapping beside Import, two side-by-side village lists with independent scroll, side-by-side manual match, scoped/unscoped village merge fixes, search history, Father name in reports, Cluster total, 33 reports, encrypted APK assets and fail-closed signature check."
+    "**Glass Work ↔ Knowledge tab slide:** the active tab highlight is now a glass sliding pill that glides smoothly between Work and Knowledge, and the Work / Knowledge panels slide in from their respective sides.",
+    "**Smooth view and card entrances:** views enter with a light fade-up, Home module cards appear with a short stagger, and menu drawers slide open with a soft scrim fade.",
+    "**Tactile press and bounce feedback:** buttons, module cards, tabs and tiles give a gentle press response; the active bottom-dock icon gives a small bounce.",
+    "**Polished popups and accordions:** modals, update/modal boxes and expanded menu accordion bodies open smoothly.",
+    "**Reduced-motion safe:** every new animation is disabled automatically when the phone's reduced-motion setting is on; the custom floating pill bottom navigation and all existing 1.3.110 features remain.",
+    "**Unchanged:** updated caption **Offline Smart Agri Assistant**, **By TeamMT (MoviesThrone)** header credit, Village mapping beside Import, side-by-side village lists, scoped/unscoped merge fixes, 33 reports, encrypted APK assets and fail-closed signature check."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.110/AEO-Agri-Suite-v1.3.110.apk",
-  "size": 4227682
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.111/AEO-Agri-Suite-v1.3.111.apk",
+  "size": 4233478
 }
