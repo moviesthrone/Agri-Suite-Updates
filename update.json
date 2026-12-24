@@ -1,12 +1,11 @@
 {
-  "version": "1.3.109",
+  "version": "1.3.110",
   "notes": [
-    "**Menu Import row:** **📥 Import** and **🏘️ Village mapping** now sit side-by-side in the **Import** section of the Menu. Tapping **Village mapping** opens Mini RB & CB and jumps straight to the village mapping card.",
-    "**Two village lists side-by-side on phones:** the **RB, CB, Bima Excel villages** list and the **Farmer Registry Excel villages** list are now shown in two columns side-by-side on every screen size, including phone portrait. Each list has its own compact header and its own vertical scroll, so names stay visible (wrapped clearly) while both sources can be compared row by row.",
-    "**Manual match stays side-by-side:** the two village dropdowns (RB/CB/Bima on the left, Farmer Registry on the right) sit side-by-side with the merge button below them.",
-    "**Compact phone styling:** smaller padded rows, wrapped source counts, readable match badges and a compact guide strip keep both columns inside the phone width without horizontal scrolling.",
-    "**Unchanged:** both village lists are raw Excel spellings with source counts, same-name auto match, match suggestions, **Same village — Merge**, **Different villages**, manual match, **↩ Undo**, scoped alias safety, unscoped Farmer Registry support from 1.3.108, all earlier features, 33 reports, encrypted APK assets and fail-closed signature check."
+    "**Updated app caption:** the header subtitle now reads **Offline Smart Agri Assistant** in Telugu and English modes (earlier: Offline AEO Companion).",
+    "**Updated developer credit:** the top header credit now reads **By TeamMT (MoviesThrone)** (earlier: Developed By TeamMT (MoviesThrone)); PDF and Excel export footers keep their **By TeamMT (MoviesThrone)** attribution.",
+    "**Custom bottom navigation included:** keeps the floating pill bottom-nav dock and extra footer spacing, together with the 1.3.109 two-column village mapping layout and compact phone styling.",
+    "**Unchanged:** Village mapping beside Import, two side-by-side village lists with independent scroll, side-by-side manual match, scoped/unscoped village merge fixes, search history, Father name in reports, Cluster total, 33 reports, encrypted APK assets and fail-closed signature check."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.109/AEO-Agri-Suite-v1.3.109.apk",
-  "size": 4224990
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.110/AEO-Agri-Suite-v1.3.110.apk",
+  "size": 4227682
 }
