@@ -1,13 +1,14 @@
 {
-  "version": "1.3.111",
+  "version": "1.3.112",
   "notes": [
-    "**Glass Work ↔ Knowledge tab slide:** the active tab highlight is now a glass sliding pill that glides smoothly between Work and Knowledge, and the Work / Knowledge panels slide in from their respective sides.",
-    "**Smooth view and card entrances:** views enter with a light fade-up, Home module cards appear with a short stagger, and menu drawers slide open with a soft scrim fade.",
-    "**Tactile press and bounce feedback:** buttons, module cards, tabs and tiles give a gentle press response; the active bottom-dock icon gives a small bounce.",
-    "**Polished popups and accordions:** modals, update/modal boxes and expanded menu accordion bodies open smoothly.",
-    "**Reduced-motion safe:** every new animation is disabled automatically when the phone's reduced-motion setting is on; the custom floating pill bottom navigation and all existing 1.3.110 features remain.",
-    "**Unchanged:** updated caption **Offline Smart Agri Assistant**, **By TeamMT (MoviesThrone)** header credit, Village mapping beside Import, side-by-side village lists, scoped/unscoped merge fixes, 33 reports, encrypted APK assets and fail-closed signature check."
+    "**Graph button on every Cluster Profile card:** the Home cards for Crop Booking (CB), Rythu Bharosa (RB), Farmer Registry, Crops — Season wise and Classification now show a **📊 Graph** button in the top-right, immediately before **Search** / **Reports**. Tapping it opens an offline chart for that card.",
+    "**Cultivated, Irrigated, Cropped area, Unirrigated, Non arable:** the Crop Booking (CB) graph shows horizontal bars for **Cultivated area**, **Cropped area** (cultivated minus No Crop), **Irrigated area**, **Unirrigated area** and **Non arable area**, with acres/guntas values and proportional bars.",
+    "**Farmers Classification graph:** the Classification card graph shows land-holding classes (Marginal, Small, Semi-medium, Medium, Large and Unknown when present) and caste-wise farmer counts with share percentages.",
+    "**More card graphs:** Rythu Bharosa shows credited / not credited / unknown farmer counts and credited / not credited amounts; Farmer Registry shows Claimed, Completed, Total Claimed, Pending, Actual Pending and Old/New PPB pending counts; Crops — Season wise shows crop-wise area for the active season.",
+    "**Offline, theme-friendly charts:** pure HTML/CSS bars (no internet or new libraries), Telugu and English labels, light and dark theme support, Escape / close / outside-tap dismissal, and reduced-motion support.",
+    "**Credit cleanup:** removed the earlier personal credit everywhere and kept only **Developed By TeamMT (MoviesThrone)** in the header, module footers, About, activation page, Tour Diary, exports, LICENSE and README.",
+    "**Unchanged:** smooth UX motion pack and glass Work ↔ Knowledge tab slide, Offline Smart Agri Assistant caption, Village mapping beside Import, side-by-side village lists, 33 reports, 15-column Registry Excel, encrypted APK assets and fail-closed signature check."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.111/AEO-Agri-Suite-v1.3.111.apk",
-  "size": 4233390
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.112/AEO-Agri-Suite-v1.3.112.apk",
+  "size": 4247962
 }
