@@ -1,11 +1,12 @@
 {
-  "version": "1.3.113",
+  "version": "1.3.115",
   "notes": [
-    "**App name and credit on one line:** the top bar now shows **AEO Agri Suite** and the **Developed By TeamMT (MoviesThrone)** pill side by side on the first row; **Offline Smart Agri Assistant** stays on its own row below, with the language, theme and menu buttons beside it.",
-    "**Fits narrow phones:** the title and credit pill scale smoothly and never wrap into extra rows on compact phone widths.",
-    "**Exact footer credit:** the menu footer, every module footer, About, Tour Diary, activation page and Graph modal now read exactly **© 2026 Copyrights reserved · Developed By TeamMT (MoviesThrone)**.",
-    "**Unchanged:** all 1.3.112 graphs and charts, 33 reports, 15-column Registry Excel, offline encrypted assets and fail-closed signature check."
+    "**Top bar layout matches the reference image:** the brand block (title + pill on line 1, \"Offline Smart Agri Assistant\" below) is one left column; the language, theme and menu buttons are one right column vertically centred across both lines.",
+    "**Credit pill text:** shortened to `By TeamMT (MoviesThrone)` in the top bar. All footer credits remain the exact `© 2026 Copyrights reserved · Developed By TeamMT (MoviesThrone)`.",
+    "**Responsive sizes:** title, pill and caption scale with the screen width, and buttons shrink slightly on narrow phones so the full pill stays readable.",
+    "**Unchanged:** Firebase online licence verification code (still off with placeholder config), activation screen retry, 7-day grace, remote revoke, all graphs, 33 reports, 15-column Registry Excel, encrypted APK assets and fail-closed signature check.",
+    "> **Before uploading:** replace `.github/workflows/build-apk.yml` in the source repo with this zip's `github-workflow-copy-paste.yml` (the copy inside the zip is the same) if possible, then upload `AEO-Agri-Suite-v1.3.115.zip` at the repo root and run the workflow. The updated workflow lists `AEO-Agri-Suite-v1.3.115.zip` first and keeps the cleanup that deletes any leftover `app/src/main/assets/diag/` diagnostic photos, `agri-diag-photos.js` and stale `assets/secure/` files; the zip's own `tools/obfuscate.js` and `tools/encrypt-assets.js` also delete the leftovers during the build. The workflow obfuscates the app JavaScript after configuring the update/content URLs, encrypts all text assets into `assets/secure/*.bin`, and then runs Gradle. The source zip stays readable for maintenance; only the APK carries encrypted assets. It still skips `update.json` for any `-preview` / `-restore` build. Also upload the latest `content.json` to the public updates repo so installed apps can sync the updated crop guides."
   ],
-  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.113/AEO-Agri-Suite-v1.3.113.apk",
-  "size": 4248538
+  "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.115/AEO-Agri-Suite-v1.3.115.apk",
+  "size": 4250734
 }
