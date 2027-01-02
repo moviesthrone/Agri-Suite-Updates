@@ -10,5 +10,5 @@
     "> **Before uploading:** replace `.github/workflows/build-apk.yml` in the source repo with this zip's `github-workflow-copy-paste.yml` (the copy inside the zip is the same) if possible, then upload `AEO-Agri-Suite-v1.3.130.zip` at the repo root and run the workflow. The updated workflow lists `AEO-Agri-Suite-v1.3.130.zip` first and keeps the cleanup that deletes any leftover `app/src/main/assets/diag/` diagnostic photos, `agri-diag-photos.js` and stale `assets/secure/` files; the zip's own `tools/obfuscate.js` and `tools/encrypt-assets.js` also delete the leftovers during the build. The workflow obfuscates the app JavaScript after configuring the update/content URLs, encrypts all text assets into `assets/secure/*.bin`, and then runs Gradle. The source zip stays readable for maintenance; only the APK carries encrypted assets. It still skips `update.json` for any `-preview` / `-restore` build. Also upload the latest `content.json` to the public updates repo so installed apps can sync the updated crop guides."
   ],
   "apk": "https://github.com/moviesthrone/Agri-Suite-Updates/releases/download/v1.3.130/AEO-Agri-Suite-v1.3.130.apk",
-  "size": 4353542
+  "size": 4380342
 }
